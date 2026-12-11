@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:09:20.131Z",
+ "updated": "2026-12-11T10:12:32.424Z",
  "hilal": {
   "teamId": 2932,
   "upcoming": [
@@ -3738,7 +3738,7 @@
   {
    "endpoint": "fixtures",
    "params": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "timezone": "Asia/Riyadh"
    },
    "error": [
@@ -3748,7 +3748,7 @@
   {
    "endpoint": "fixtures",
    "params": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "timezone": "Asia/Riyadh"
    },
    "error": [
@@ -3762,13 +3762,13 @@
     "timezone": "Asia/Riyadh"
    },
    "error": [
-    "Free plans do not have access to this date, try from 2026-12-09 to 2026-12-11."
+    "Free plans do not have access to this date, try from 2026-12-10 to 2026-12-12."
    ]
   },
   {
    "endpoint": "fixtures",
    "params": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "timezone": "Asia/Riyadh"
    },
    "error": [
