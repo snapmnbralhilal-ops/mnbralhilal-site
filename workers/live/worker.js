@@ -31,7 +31,7 @@ export default {
     const url = new URL(req.url);
     if (req.method === "OPTIONS") return new Response(null, { headers: CORS });
     try {
-      if (url.pathname === "/live") return json((await env.KV.get("live", "json")) || { status: "idle" }, 10);
+      if (url.pathname === "/live") return json((await store(env).get("live", "json")) || { status: "idle" }, 10);
       // Roshn source-of-truth: bypass the delayed KV snapshot, cache only 15s.
       if (url.pathname === "/today-now") {
         const day = today();
@@ -81,10 +81,10 @@ export default {
       }
       if (url.pathname === "/live-today") {
         if (url.searchParams.get("reset") === "1" && (await isAdmin(req, env))) {
-          await env.KV.delete("live-today");
+          await store(env).delete("live-today");
           return noStore({ ok: true, reset: true });
         }
-        return json((await env.KV.get("live-today", "json")) || { at: 0, matches: {} }, 5);
+        return json((await store(env).get("live-today", "json")) || { at: 0, matches: {} }, 5);
       }
       // تفاصيل مباراة واحدة.
       // كل مباراة = نتيجة حية (من /live للهلال أو /live-today لغيرها) + تشكيلات/إحصائيات من الملف
@@ -114,14 +114,14 @@ export default {
         try { fileData = await site(env, `data/fixtures/${id}.json`); } catch (e) {}
 
         // (ب) /live للهلال، أو /live-today لباقي المباريات
-        const liveKV = await env.KV.get("live", "json");
+        const liveKV = await store(env).get("live", "json");
         const liveMatch = liveKV?.match;
         let overlay = null, overlayAt = 0;
         if (liveMatch && liveMatch.id === +id) {
           overlay = liveMatch;
           overlayAt = liveKV.fetchedAt || Date.now();
         } else {
-          const lt = await env.KV.get("live-today", "json");
+          const lt = await store(env).get("live-today", "json");
           if (lt?.matches?.[id]) { overlay = lt.matches[id]; overlayAt = lt.at || Date.now(); }
         }
 
@@ -177,14 +177,14 @@ export default {
         if (fileData && fileData.m) return json({ ...fileData, source: "file" }, 15);
 
         const cacheKey = "m:" + id;
-        const cached = await env.KV.get(cacheKey, "json");
+        const cached = await store(env).get(cacheKey, "json");
         if (cached && Date.now() - cached.at < 15000) return json(cached, 15);
         try {
           const r = await api(env, { id });
           const fx = r && r[0];
           if (fx) {
             const data = { at: Date.now(), m: slimFull(fx) };
-            await env.KV.put(cacheKey, JSON.stringify(data), { expirationTtl: 2 * 3600 });
+            await store(env).put(cacheKey, JSON.stringify(data), { expirationTtl: 2 * 3600 });
             return json(data, 15);
           }
         } catch (e) {}
@@ -221,14 +221,14 @@ export default {
         return result;
       }
       if (url.pathname === "/standings") {
-        const T = (await env.KV.get("tables", "json")) || { leagues: {} };
+        const T = (await store(env).get("tables", "json")) || { leagues: {} };
         const out = {};
         for (const [k] of TABLES) if (T.leagues[k]?.rows) out[k] = { season: T.leagues[k].season, rows: T.leagues[k].rows, at: T.leagues[k].fetchedAt };
         return json({ at: Date.now(), leagues: out }, 30);
       }
       if (url.pathname === "/health") {
         if (url.searchParams.has("refresh")) await schedule(env, true);
-        const [sched, usage] = await Promise.all([env.KV.get("sched", "json"), env.KV.get("usage:" + today(), "json")]);
+        const [sched, usage] = await Promise.all([store(env).get("sched", "json"), store(env).get("usage:" + today(), "json")]);
         return noStore({ ok: true, interval: +env.LIVE_INTERVAL, scheduleAt: sched?.at ? new Date(sched.at).toISOString() : null,
           schedule: sched?.matches || [], scheduleErrors: sched?.errors || [], requestsToday: usage?.n || 0, admin: !!env.GH_TOKEN });
       }
@@ -273,7 +273,7 @@ async function site(env, path) {
 
 /* ============ جدول مباريات الهلال (من ملفات الموقع) ============ */
 async function schedule(env, force = false) {
-  const cached = await env.KV.get("sched", "json");
+  const cached = await store(env).get("sched", "json");
   const ttl = cached && cached.matches?.length && !cached.errors?.length ? 20 * 60e3 : 3 * 60e3;
   if (!force && cached && Date.now() - cached.at < ttl) return cached.matches;
   const matches = [], errors = [];
@@ -297,10 +297,10 @@ async function schedule(env, force = false) {
   const prev = JSON.stringify(cached?.matches || []) + JSON.stringify(cached?.errors || []);
   // نكتب في KV بس لو تغيّر شي أو مرّت 6 ساعات (حد KV المجاني 1000 كتابة باليوم)
   if (!cached || prev !== JSON.stringify(uniq) + JSON.stringify(errors) || Date.now() - cached.at > 6 * 3600e3)
-    await env.KV.put("sched", JSON.stringify({ at: Date.now(), matches: uniq, errors }));
-  const games = (await env.KV.get("games", "json")) || [];
+    await store(env).put("sched", JSON.stringify({ at: Date.now(), matches: uniq, errors }));
+  const games = (await store(env).get("games", "json")) || [];
   const merged = [...new Set([...games, ...uniq.map((m) => new Date(m.date).getTime())])].sort((a, b) => a - b).slice(-12);
-  if (merged.join() !== games.join()) await env.KV.put("games", JSON.stringify(merged));
+  if (merged.join() !== games.join()) await store(env).put("games", JSON.stringify(merged));
   return uniq;
 }
 
@@ -350,7 +350,7 @@ const oppGoals = (m) => (m ? (m.home.id === HILAL ? m.goals[1] : m.goals[0]) : 0
 
 async function pollOnce(env, win) {
   const now = Date.now();
-  const last = env._live || (await env.KV.get("live", "json")) || {};
+  const last = env._live || (await store(env).get("live", "json")) || {};
   const interval = Math.max(10, +env.LIVE_INTERVAL || 180) * 1000;
   if (last.kickoff === win.kickoff && DONE.includes(last.match?.status)) return;
   if (last.kickoff === win.kickoff && last.fetchedAt && now - last.fetchedAt < interval - 2000) return;
@@ -372,7 +372,7 @@ async function pollOnce(env, win) {
   const sig = (o) => JSON.stringify([o.status, o.match?.status, o.match?.elapsed, o.match?.goals, o.match?.events?.length]);
   if (last.kickoff !== win.kickoff || sig(out) !== sig(last) || now - (last.savedAt || 0) > 55e3) {
     out.savedAt = now; env._live = out;
-    await env.KV.put("live", JSON.stringify(out));
+    await store(env).put("live", JSON.stringify(out));
   } else { out.savedAt = last.savedAt; env._live = out; }
 
   // تنبيهات: هدف للهلال، ونهاية المباراة (لمشتركي الهلال فقط)
@@ -401,7 +401,7 @@ async function pollRoshn(env, activeList) {
   const map = {};
   for (const f of all) { const s = slim(f); map[s.id] = s; }
   // ندمج دائماً مع الـprev لمعالجة المباريات اللي انتهت نافذتها (حتى لو API رجّع فاضي)
-  const prev = (await env.KV.get("live-today", "json"))?.matches || {};
+  const prev = (await store(env).get("live-today", "json"))?.matches || {};
   const todayKey = today();
   let changed = all.length > 0;
   let confirms = 0;   // حد أقصى لطلبات التأكيد بالنبضة
@@ -432,10 +432,10 @@ async function pollRoshn(env, activeList) {
   }
   // مباريات رجعت من API بحالة نهائية مباشرة
   for (const s of Object.values(map)) if (DONE.includes(s.status) && !(prev[s.id] && DONE.includes(prev[s.id].status))) await recordFinished(env, s);
-  if (changed) await env.KV.put("live-today", JSON.stringify({ at: now, matches: map }), { expirationTtl: 36 * 3600 });
+  if (changed) await store(env).put("live-today", JSON.stringify({ at: now, matches: map }), { expirationTtl: 36 * 3600 });
   if (!activeList || !activeList.length) return;
   const byId = new Map(all.map((f) => [f.fixture.id, f]));
-  const last = (await env.KV.get("roshn", "json")) || {};
+  const last = (await store(env).get("roshn", "json")) || {};
   const out = { ...last };
   let touched = false;
   for (const [idS, meta] of activeList) {
@@ -457,7 +457,7 @@ async function pollRoshn(env, activeList) {
     const t = out[k].t || 0;
     if (now - t > 24 * 3600e3 && DONE.includes(out[k].s)) { delete out[k]; touched = true; }
   }
-  if (touched) await env.KV.put("roshn", JSON.stringify(out), { expirationTtl: 7 * 86400 });
+  if (touched) await store(env).put("roshn", JSON.stringify(out), { expirationTtl: 7 * 86400 });
 }
 /* ============ الترتيب الحي ============
    جدول API-Football يتأخر عن النتائج (أحياناً ساعات). الحل بدون حالة محفوظة:
@@ -500,7 +500,7 @@ function applyMissing(rows, finished) {
 async function refreshTable(env, key) {
   const id = TABLES.find(([k]) => k === key)?.[1];
   const season = seasonNow();
-  const T = (await env.KV.get("tables", "json")) || { leagues: {} };
+  const T = (await store(env).get("tables", "json")) || { leagues: {} };
   T.leagues[key] = { ...(T.leagues[key] || {}), tried: Date.now() };
   delete (T.dirty || {})[key];
   const [st, fin] = await Promise.all([
@@ -513,20 +513,20 @@ async function refreshTable(env, key) {
       gd: r.goalsDiff, played: r.all.played, win: r.all.win, draw: r.all.draw, lose: r.all.lose, description: r.description || "" }));
     T.leagues[key] = { rows: fin ? applyMissing(rows, fin) : rows, season, fetchedAt: Date.now(), tried: Date.now() };
   }
-  await env.KV.put("tables", JSON.stringify(T));
+  await store(env).put("tables", JSON.stringify(T));
 }
 // مباراة خلصت → دوريها يتحدث بالنبضة الجاية
 async function recordFinished(env, s) {
   const key = TABLE_KEY[s?.league?.id];
   if (!key) return;
-  const T = (await env.KV.get("tables", "json")) || { leagues: {} };
+  const T = (await store(env).get("tables", "json")) || { leagues: {} };
   if (T.dirty?.[key]) return;
   T.dirty = { ...(T.dirty || {}), [key]: Date.now() };
-  await env.KV.put("tables", JSON.stringify(T));
+  await store(env).put("tables", JSON.stringify(T));
 }
 // نبضة واحدة بالدقيقة: دوري فيه نتيجة جديدة أولاً، وإلا الأقدم تحديثاً
 async function tableTick(env, activeHours) {
-  const T = (await env.KV.get("tables", "json")) || { leagues: {} };
+  const T = (await store(env).get("tables", "json")) || { leagues: {} };
   const dirty = Object.entries(T.dirty || {}).sort((a, b) => a[1] - b[1])[0]?.[0];
   if (dirty) return refreshTable(env, dirty);
   const maxAge = activeHours ? 6 * 60e3 : 60 * 60e3;
@@ -613,8 +613,8 @@ async function tick(env) {
 
   // لو مباراة الهلال قبل البداية، ثبّت الحالة في live
   if (m && now < m.kickoff) {
-    const cur = await env.KV.get("live", "json");
-    if (!(cur && cur.kickoff === m.kickoff)) await env.KV.put("live", JSON.stringify({ status: "pre", kickoff: m.kickoff, updated: new Date().toISOString() }));
+    const cur = await store(env).get("live", "json");
+    if (!(cur && cur.kickoff === m.kickoff)) await store(env).put("live", JSON.stringify({ status: "pre", kickoff: m.kickoff, updated: new Date().toISOString() }));
   }
 
   const interval = Math.max(10, +env.LIVE_INTERVAL || 180);
@@ -637,14 +637,14 @@ async function tick(env) {
 async function flushUsage(env) {
   if (!env._calls) return;
   const key = "usage:" + today();
-  const u = (await env.KV.get(key, "json")) || { n: 0 };
+  const u = (await store(env).get(key, "json")) || { n: 0 };
   u.n += env._calls; env._calls = 0;
-  await env.KV.put(key, JSON.stringify(u), { expirationTtl: 3 * 86400 });
+  await store(env).put(key, JSON.stringify(u), { expirationTtl: 3 * 86400 });
 }
 
 /* ============ احتساب نقاط دوري التوقعات ============ */
 async function settle(env, k) {
-  const live = await env.KV.get("live", "json");
+  const live = await store(env).get("live", "json");
   if (!(live && live.kickoff === k && live.status === "done" && live.match)) return;
   const lg = env.LEAGUE.get(env.LEAGUE.idFromName("league"));
   if ((await (await lg.fetch(`https://l/settled?k=${k}`)).json()).settled) return;
@@ -687,17 +687,17 @@ async function arName(env, name) {
 async function currentGame(env) {
   const now = Date.now();
   // Refresh schedule if the next game is missing, rather than keeping a stale games KV.
-  let games = (await env.KV.get("games", "json")) || [];
+  let games = (await store(env).get("games", "json")) || [];
   let ordered = [...new Set(games.map(Number).filter(Number.isFinite))].sort((a, b) => a - b);
   if (!ordered.some(k => k > now)) {
     await schedule(env, true);
-    games = (await env.KV.get("games", "json")) || [];
+    games = (await store(env).get("games", "json")) || [];
     ordered = [...new Set(games.map(Number).filter(Number.isFinite))].sort((a, b) => a - b);
   }
   const next = ordered.find(k => k > now) ?? null;
   const recent = ordered.filter(k => k <= now).pop();
   if (recent == null) return next;
-  const live = await env.KV.get("live", "json");
+  const live = await store(env).get("live", "json");
   if (live?.kickoff === recent && live.status === "done") {
     // If the match was confirmed finished long ago, don't restart the voting clock
     // when a new deployment first introduces finishedAt.
@@ -712,7 +712,7 @@ async function currentGame(env) {
 }
 async function phaseOf(env, k) {
   const now = Date.now();
-  const live = await env.KV.get("live", "json");
+  const live = await store(env).get("live", "json");
   let final = null;
   if (live && live.kickoff === k && live.match) final = { hilal: hilalGoals(live.match), opp: oppGoals(live.match), done: live.status === "done" };
   let phase;
@@ -759,6 +759,43 @@ const outcomeKey = (h, o) => (h > o ? "w" : h < o ? "l" : "d");
 const inc = (obj, key, by) => { obj[key] = (obj[key] || 0) + by; if (obj[key] <= 0) delete obj[key]; };
 const int = (v, lo, hi) => Number.isInteger(v) && v >= lo && v <= hi;
 const top = (obj, n) => Object.entries(obj || {}).sort((x, y) => y[1] - x[1]).slice(0, n);
+
+/* ============ التخزين ============
+   كل الحالة المتغيّرة (النتائج المباشرة، مباريات اليوم، الترتيب، العدّاد) تنحفظ في Durable Object
+   بدل KV: حد KV المجاني 1000 كتابة باليوم كان يخلص العصر ويوقف كل التحديث المباشر لين الساعة 3 الفجر.
+   SQLite Durable Object حدّه المجاني 100,000 كتابة باليوم. */
+function store(env) {
+  if (env._store) return env._store;
+  const stub = env.STORE.get(env.STORE.idFromName("main"));
+  const call = (method, key, q = "", body) => stub.fetch(`https://store/?k=${encodeURIComponent(key)}${q}`, { method, body });
+  return (env._store = {
+    async get(key) { const r = await call("GET", key); if (r.status === 404) return null; return r.json(); },
+    async put(key, value, opts) {
+      const r = await call("PUT", key, opts?.expirationTtl ? `&ttl=${opts.expirationTtl}` : "", typeof value === "string" ? value : JSON.stringify(value));
+      if (!r.ok) throw new Error("store put " + key + ": HTTP " + r.status);
+    },
+    async delete(key) { await call("DELETE", key); }
+  });
+}
+export class Store {
+  constructor(ctx) { this.s = ctx.storage; }
+  async fetch(req) {
+    const url = new URL(req.url), key = url.searchParams.get("k");
+    if (!key) return new Response("missing key", { status: 400 });
+    if (req.method === "GET") {
+      const v = await this.s.get(key);
+      if (!v || (v.exp && v.exp < Date.now())) return new Response("null", { status: 404 });
+      return new Response(v.v, { headers: { "content-type": "application/json" } });
+    }
+    if (req.method === "PUT") {
+      const ttl = +url.searchParams.get("ttl") || 0;
+      await this.s.put(key, { v: await req.text(), exp: ttl ? Date.now() + ttl * 1000 : 0 });
+      return new Response("ok");
+    }
+    if (req.method === "DELETE") { await this.s.delete(key); return new Response("ok"); }
+    return new Response("method", { status: 405 });
+  }
+}
 
 export class Game {
   constructor(ctx) { this.s = ctx.storage; }

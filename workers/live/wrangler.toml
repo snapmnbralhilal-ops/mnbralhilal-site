@@ -41,3 +41,12 @@ class_name = "Push"
 [[migrations]]
 tag = "v2"
 new_sqlite_classes = ["League", "Push"]
+
+# الحالة المباشرة (بدل KV — حد الكتابة المجاني في KV ما يكفي التحديث كل 15 ثانية)
+[[durable_objects.bindings]]
+name = "STORE"
+class_name = "Store"
+
+[[migrations]]
+tag = "v3"
+new_sqlite_classes = ["Store"]
