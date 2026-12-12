@@ -33,5 +33,10 @@ jobs:
           active = [m for m in matches.values() if m.get("status") in live and abs(now-datetime.datetime.fromisoformat(m["date"].replace("Z","+00:00")).timestamp()*1000)<4*3600000]
           if active and now-float(data.get("at") or 0)>120000:
               raise RuntimeError(f"Live feed stale for {int((now-float(data.get('at') or 0))/1000)} seconds")
+          print("health:", {k: health.get(k) for k in ("scheduleAt","scheduleErrors","requestsToday")})
+          try:
+              tn = get("/today-now"); ms = list((tn.get("matches") or {}).values())
+              print("today-now:", len(ms), "fixtures,", sum(1 for m in ms if m.get("status") in live), "live")
+          except Exception as e: print("today-now failed:", e)
           print(f"Worker healthy; {len(active)} active fixtures; feed age {int((now-float(data.get('at') or 0))/1000)}s")
           PY
