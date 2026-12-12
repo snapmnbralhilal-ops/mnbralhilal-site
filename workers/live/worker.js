@@ -54,7 +54,7 @@ export default {
           return result;
         } catch (e) {
           console.error("today-now", String(e));
-          return noStore({ error: "upstream-unavailable" }, 503);
+          return noStore({ error: "upstream-unavailable", detail: String(e && e.message || e).slice(0, 300) }, 503);
         }
       }
       if (url.pathname === "/roshn-now") {
