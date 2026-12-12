@@ -765,17 +765,16 @@ const top = (obj, n) => Object.entries(obj || {}).sort((x, y) => y[1] - x[1]).sl
    بدل KV: حد KV المجاني 1000 كتابة باليوم كان يخلص العصر ويوقف كل التحديث المباشر لين الساعة 3 الفجر.
    SQLite Durable Object حدّه المجاني 100,000 كتابة باليوم. */
 function store(env) {
-  if (env._store) return env._store;
-  const stub = env.STORE.get(env.STORE.idFromName("main"));
-  const call = (method, key, q = "", body) => stub.fetch(`https://store/?k=${encodeURIComponent(key)}${q}`, { method, body });
-  return (env._store = {
+  // stub جديد لكل طلب: Cloudflare ما يسمح نعيد استخدام كائن I/O بين طلبات مختلفة
+  const call = (method, key, q = "", body) => env.STORE.get(env.STORE.idFromName("main")).fetch(`https://store/?k=${encodeURIComponent(key)}${q}`, { method, body });
+  return {
     async get(key) { const r = await call("GET", key); if (r.status === 404) return null; return r.json(); },
     async put(key, value, opts) {
       const r = await call("PUT", key, opts?.expirationTtl ? `&ttl=${opts.expirationTtl}` : "", typeof value === "string" ? value : JSON.stringify(value));
       if (!r.ok) throw new Error("store put " + key + ": HTTP " + r.status);
     },
     async delete(key) { await call("DELETE", key); }
-  });
+  };
 }
 export class Store {
   constructor(ctx) { this.s = ctx.storage; }
