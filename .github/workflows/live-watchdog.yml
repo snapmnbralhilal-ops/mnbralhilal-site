@@ -16,12 +16,14 @@ jobs:
       - name: Verify live worker and freshness
         run: |
           python3 - <<'PY'
-          import json, urllib.request, datetime
+          import json, urllib.request, urllib.error, datetime
           base = "https://mnbr-live.snapmnbralhilal.workers.dev"
           def get(path):
-              with urllib.request.urlopen(urllib.request.Request(base+path, headers={"Cache-Control":"no-cache","User-Agent":"Mozilla/5.0 (mnbr-watchdog)"}), timeout=18) as r:
-                  if r.status != 200: raise RuntimeError(f"{path}: HTTP {r.status}")
-                  return json.load(r)
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(base+path, headers={"Cache-Control":"no-cache","User-Agent":"Mozilla/5.0 (mnbr-watchdog)"}), timeout=18) as r:
+                      return json.load(r)
+              except urllib.error.HTTPError as e:
+                  raise RuntimeError(f"{path}: HTTP {e.code} {e.read()[:500]!r}")
           health = get("/health")
           if not health.get("ok"): raise RuntimeError("Worker health failed")
           data = get("/live-today")
