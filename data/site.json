@@ -1,36 +1,8 @@
 {
- "updated": "2026-12-17T19:57:32.662Z",
+ "updated": "2026-12-17T23:25:25.150Z",
  "hilal": {
   "teamId": 2932,
   "upcoming": [
-   {
-    "id": -2026111306,
-    "date": "2026-12-17T20:30:00+03:00",
-    "status": "NS",
-    "elapsed": null,
-    "venue": "المملكة أرينا - الرياض",
-    "league": {
-     "id": 307,
-     "name": "Pro League",
-     "country": "Saudi-Arabia",
-     "logo": "https://media.api-sports.io/football/leagues/307.png",
-     "round": "Regular Season - 16"
-    },
-    "home": {
-     "id": 2932,
-     "name": "Al-Hilal Saudi FC",
-     "ar": "الهلال",
-     "logo": "https://media.api-sports.io/football/teams/2932.png"
-    },
-    "away": {
-     "id": 2951,
-     "name": "Abha",
-     "ar": "أبها",
-     "logo": "https://media.api-sports.io/football/teams/2951.png"
-    },
-    "goals": null,
-    "verified": true
-   },
    {
     "id": -2026111307,
     "date": "2026-12-21T17:45:00+03:00",
@@ -547,8 +519,8 @@
   },
   {
    "tag": "الهلال",
-   "title": "الهلال يستضيف أبها في دوري روشن السعودي",
-   "body": "الخميس، 17 ديسمبر الساعة 20:30 بتوقيت مكة.",
+   "title": "الهلال يحل ضيفاً على الرياض في دوري روشن السعودي",
+   "body": "الاثنين، 21 ديسمبر الساعة 17:45 بتوقيت مكة.",
    "link": "#hilal"
   },
   {
@@ -3291,7 +3263,7 @@
   {
    "endpoint": "fixtures",
    "params": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "timezone": "Asia/Riyadh"
    },
    "error": [
@@ -3301,7 +3273,7 @@
   {
    "endpoint": "fixtures",
    "params": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "timezone": "Asia/Riyadh"
    },
    "error": [
@@ -3321,11 +3293,11 @@
   {
    "endpoint": "fixtures",
    "params": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "timezone": "Asia/Riyadh"
    },
    "error": [
-    "You have reached the request limit for the day, Go to https://dashboard.api-football.com to upgrade your plan."
+    "Free plans do not have access to this date, try from 2026-12-16 to 2026-12-18."
    ]
   }
  ],
