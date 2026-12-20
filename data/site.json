@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:07:29.354Z",
+ "updated": "2026-12-20T04:51:44.416Z",
  "hilal": {
   "teamId": 2932,
   "upcoming": [
@@ -1476,7 +1476,7 @@
       "date": "2026-12-19T19:00:00+03:00",
       "status": "FT",
       "elapsed": 90,
-      "venue": "Kuwait City",
+      "venue": "Kuwait",
       "league": {
        "id": 826,
        "name": "Super Cup",
