@@ -1,36 +1,8 @@
 {
- "updated": "2026-12-21T17:33:29.037Z",
+ "updated": "2026-12-21T23:48:09.516Z",
  "hilal": {
   "teamId": 2932,
   "upcoming": [
-   {
-    "id": -2026111307,
-    "date": "2026-12-21T17:45:00+03:00",
-    "status": "NS",
-    "elapsed": null,
-    "venue": "مدينة الأمير فيصل بن فهد - الرياض",
-    "league": {
-     "id": 307,
-     "name": "Pro League",
-     "country": "Saudi-Arabia",
-     "logo": "https://media.api-sports.io/football/leagues/307.png",
-     "round": "Regular Season - 9 (postponed)"
-    },
-    "home": {
-     "id": 10511,
-     "name": "Al Riyadh",
-     "ar": "الرياض",
-     "logo": "https://media.api-sports.io/football/teams/10511.png"
-    },
-    "away": {
-     "id": 2932,
-     "name": "Al-Hilal Saudi FC",
-     "ar": "الهلال",
-     "logo": "https://media.api-sports.io/football/teams/2932.png"
-    },
-    "goals": null,
-    "verified": true
-   },
    {
     "id": -2026111308,
     "date": "2027-01-01T20:30:00+03:00",
@@ -519,8 +491,8 @@
   },
   {
    "tag": "الهلال",
-   "title": "الهلال يحل ضيفاً على الرياض في دوري روشن السعودي",
-   "body": "الاثنين، 21 ديسمبر الساعة 17:45 بتوقيت مكة.",
+   "title": "الهلال يحل ضيفاً على النصر في دوري روشن السعودي",
+   "body": "الجمعة، 1 يناير الساعة 20:30 بتوقيت مكة.",
    "link": "#hilal"
   },
   {
@@ -3140,7 +3112,7 @@
   {
    "endpoint": "fixtures",
    "params": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "timezone": "Asia/Riyadh"
    },
    "error": [
@@ -3150,7 +3122,7 @@
   {
    "endpoint": "fixtures",
    "params": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "timezone": "Asia/Riyadh"
    },
    "error": [
@@ -3170,11 +3142,11 @@
   {
    "endpoint": "fixtures",
    "params": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "timezone": "Asia/Riyadh"
    },
    "error": [
-    "You have reached the request limit for the day, Go to https://dashboard.api-football.com to upgrade your plan."
+    "Free plans do not have access to this date, try from 2026-12-20 to 2026-12-22."
    ]
   }
  ],
