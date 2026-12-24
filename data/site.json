@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:16:15.412Z",
+ "updated": "2026-12-24T02:44:11.355Z",
  "hilal": {
   "teamId": 2932,
   "upcoming": [
@@ -497,20 +497,214 @@
   },
   {
    "tag": "عالمي",
-   "title": "سبورتينغ لشبونة يفوز على Estoril 3-1",
-   "body": "في الدوري البرتغالي.",
+   "title": "Al Saqer يكتسح النجمة 4-0",
+   "body": "في دوري يلو.",
    "link": "#today"
   },
   {
    "tag": "عالمي",
-   "title": "13 مباراة اليوم في أبرز الدوريات",
-   "body": "أبرزها في كأس السوبر السعودي.",
+   "title": "6 مباريات اليوم في أبرز الدوريات",
+   "body": "أبرزها في دوري أدنوك الإماراتي.",
    "link": "#today"
   }
  ],
  "teamName": "الهلال",
  "season": 2026,
  "today": {
+  "date": "2026-12-24",
+  "groups": [
+   {
+    "league": {
+     "id": 301,
+     "name": "Pro League",
+     "logo": "https://media.api-sports.io/football/leagues/301.png"
+    },
+    "matches": [
+     {
+      "id": 1643085,
+      "date": "2026-12-24T15:50:00+03:00",
+      "status": "NS",
+      "elapsed": null,
+      "venue": "Dubai",
+      "league": {
+       "id": 301,
+       "name": "Pro League",
+       "country": "United-Arab-Emirates",
+       "logo": "https://media.api-sports.io/football/leagues/301.png",
+       "round": "Regular Season - 12"
+      },
+      "home": {
+       "id": 10155,
+       "name": "Al Nasr",
+       "ar": "النصر الإماراتي",
+       "logo": "https://media.api-sports.io/football/teams/10155.png"
+      },
+      "away": {
+       "id": 4912,
+       "name": "Khorfakkan",
+       "ar": "Khorfakkan",
+       "logo": "https://media.api-sports.io/football/teams/4912.png"
+      },
+      "goals": null
+     },
+     {
+      "id": 1643089,
+      "date": "2026-12-24T18:35:00+03:00",
+      "status": "NS",
+      "elapsed": null,
+      "venue": "Sharjah",
+      "league": {
+       "id": 301,
+       "name": "Pro League",
+       "country": "United-Arab-Emirates",
+       "logo": "https://media.api-sports.io/football/leagues/301.png",
+       "round": "Regular Season - 12"
+      },
+      "home": {
+       "id": 2874,
+       "name": "Sharjah FC",
+       "ar": "الشارقة",
+       "logo": "https://media.api-sports.io/football/teams/2874.png"
+      },
+      "away": {
+       "id": 2865,
+       "name": "Al Ain",
+       "ar": "العين",
+       "logo": "https://media.api-sports.io/football/teams/2865.png"
+      },
+      "goals": null
+     }
+    ]
+   },
+   {
+    "league": {
+     "id": 233,
+     "name": "Premier League",
+     "logo": "https://media.api-sports.io/football/leagues/233.png"
+    },
+    "matches": [
+     {
+      "id": 1612316,
+      "date": "2026-12-24T18:00:00+03:00",
+      "status": "NS",
+      "elapsed": null,
+      "venue": "Alexandria",
+      "league": {
+       "id": 233,
+       "name": "Premier League",
+       "country": "Egypt",
+       "logo": "https://media.api-sports.io/football/leagues/233.png",
+       "round": "Regular Season - 12"
+      },
+      "home": {
+       "id": 1572,
+       "name": "Al Ittihad",
+       "ar": "الاتحاد",
+       "logo": "https://media.api-sports.io/football/teams/1572.png"
+      },
+      "away": {
+       "id": 7520,
+       "name": "Masr",
+       "ar": "Masr",
+       "logo": "https://media.api-sports.io/football/teams/7520.png"
+      },
+      "goals": null
+     },
+     {
+      "id": 1612317,
+      "date": "2026-12-24T21:00:00+03:00",
+      "status": "NS",
+      "elapsed": null,
+      "venue": "Cairo",
+      "league": {
+       "id": 233,
+       "name": "Premier League",
+       "country": "Egypt",
+       "logo": "https://media.api-sports.io/football/leagues/233.png",
+       "round": "Regular Season - 12"
+      },
+      "home": {
+       "id": 14651,
+       "name": "Ceramica Cleopatra",
+       "ar": "Ceramica Cleopatra",
+       "logo": "https://media.api-sports.io/football/teams/14651.png"
+      },
+      "away": {
+       "id": 1577,
+       "name": "Al Ahly",
+       "ar": "الأهلي المصري",
+       "logo": "https://media.api-sports.io/football/teams/1577.png"
+      },
+      "goals": null
+     },
+     {
+      "id": 1612318,
+      "date": "2026-12-24T21:00:00+03:00",
+      "status": "NS",
+      "elapsed": null,
+      "venue": "Suez",
+      "league": {
+       "id": 233,
+       "name": "Premier League",
+       "country": "Egypt",
+       "logo": "https://media.api-sports.io/football/leagues/233.png",
+       "round": "Regular Season - 12"
+      },
+      "home": {
+       "id": 1041,
+       "name": "Petrojet",
+       "ar": "Petrojet",
+       "logo": "https://media.api-sports.io/football/teams/1041.png"
+      },
+      "away": {
+       "id": 16431,
+       "name": "Future FC",
+       "ar": "Future FC",
+       "logo": "https://media.api-sports.io/football/teams/16431.png"
+      },
+      "goals": null
+     }
+    ]
+   },
+   {
+    "league": {
+     "id": 200,
+     "name": "Botola Pro",
+     "logo": "https://media.api-sports.io/football/leagues/200.png"
+    },
+    "matches": [
+     {
+      "id": 1657501,
+      "date": "2026-12-24T21:00:00+03:00",
+      "status": "NS",
+      "elapsed": null,
+      "venue": "Casablanca",
+      "league": {
+       "id": 200,
+       "name": "Botola Pro",
+       "country": "Morocco",
+       "logo": "https://media.api-sports.io/football/leagues/200.png",
+       "round": "Regular Season - 11"
+      },
+      "home": {
+       "id": 976,
+       "name": "Raja Casablanca",
+       "ar": "الرجاء",
+       "logo": "https://media.api-sports.io/football/teams/976.png"
+      },
+      "away": {
+       "id": 968,
+       "name": "Wydad AC",
+       "ar": "Wydad AC",
+       "logo": "https://media.api-sports.io/football/teams/968.png"
+      },
+      "goals": null
+     }
+    ]
+   }
+  ]
+ },
+ "yesterday": {
   "date": "2026-12-23",
   "groups": [
    {
@@ -523,8 +717,8 @@
      {
       "id": 1660710,
       "date": "2026-12-23T19:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "Kuwait",
       "league": {
        "id": 826,
@@ -545,7 +739,10 @@
        "ar": "النصر",
        "logo": "https://media.api-sports.io/football/teams/2939.png"
       },
-      "goals": null
+      "goals": [
+       1,
+       3
+      ]
      }
     ]
    },
@@ -559,8 +756,8 @@
      {
       "id": 1604104,
       "date": "2026-12-23T15:20:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "Buraidah",
       "league": {
        "id": 308,
@@ -581,13 +778,16 @@
        "ar": "Al Saqer",
        "logo": "https://media.api-sports.io/football/teams/27480.png"
       },
-      "goals": null
+      "goals": [
+       0,
+       4
+      ]
      },
      {
       "id": 1604106,
       "date": "2026-12-23T15:25:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "Prince Abdul Aziz bin Masaad Stadium",
       "league": {
        "id": 308,
@@ -608,13 +808,16 @@
        "ar": "العدالة",
        "logo": "https://media.api-sports.io/football/teams/2950.png"
       },
-      "goals": null
+      "goals": [
+       1,
+       1
+      ]
      },
      {
       "id": 1604107,
       "date": "2026-12-23T17:35:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "",
       "league": {
        "id": 308,
@@ -635,7 +838,10 @@
        "ar": "ضمك",
        "logo": "https://media.api-sports.io/football/teams/2956.png"
       },
-      "goals": null
+      "goals": [
+       0,
+       3
+      ]
      }
     ]
    },
@@ -649,8 +855,8 @@
      {
       "id": 1643083,
       "date": "2026-12-23T15:50:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "Hatta",
       "league": {
        "id": 301,
@@ -671,13 +877,16 @@
        "ar": "Dubai United",
        "logo": "https://media.api-sports.io/football/teams/22321.png"
       },
-      "goals": null
+      "goals": [
+       1,
+       0
+      ]
      },
      {
       "id": 1643084,
       "date": "2026-12-23T15:50:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "Kalba",
       "league": {
        "id": 301,
@@ -698,13 +907,16 @@
        "ar": "بني ياس",
        "logo": "https://media.api-sports.io/football/teams/2877.png"
       },
-      "goals": null
+      "goals": [
+       1,
+       1
+      ]
      },
      {
       "id": 1643088,
       "date": "2026-12-23T18:35:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "Ajman",
       "league": {
        "id": 301,
@@ -725,7 +937,10 @@
        "ar": "الوصل",
        "logo": "https://media.api-sports.io/football/teams/2872.png"
       },
-      "goals": null
+      "goals": [
+       2,
+       2
+      ]
      }
     ]
    },
@@ -739,8 +954,8 @@
      {
       "id": 1612313,
       "date": "2026-12-23T18:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "Alexandria",
       "league": {
        "id": 233,
@@ -761,13 +976,16 @@
        "ar": "El Gouna FC",
        "logo": "https://media.api-sports.io/football/teams/1574.png"
       },
-      "goals": null
+      "goals": [
+       5,
+       2
+      ]
      },
      {
       "id": 1612314,
       "date": "2026-12-23T21:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "Alexandria",
       "league": {
        "id": 233,
@@ -788,13 +1006,16 @@
        "ar": "بيراميدز",
        "logo": "https://media.api-sports.io/football/teams/1036.png"
       },
-      "goals": null
+      "goals": [
+       0,
+       0
+      ]
      },
      {
       "id": 1612315,
       "date": "2026-12-23T21:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "Ismailia",
       "league": {
        "id": 233,
@@ -815,7 +1036,10 @@
        "ar": "El Geish",
        "logo": "https://media.api-sports.io/football/teams/1039.png"
       },
-      "goals": null
+      "goals": [
+       1,
+       0
+      ]
      }
     ]
    },
@@ -829,8 +1053,8 @@
      {
       "id": 1657498,
       "date": "2026-12-23T19:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "Berkane",
       "league": {
        "id": 200,
@@ -851,13 +1075,16 @@
        "ar": "Widad Témara",
        "logo": "https://media.api-sports.io/football/teams/3458.png"
       },
-      "goals": null
+      "goals": [
+       1,
+       1
+      ]
      },
      {
       "id": 1657499,
       "date": "2026-12-23T21:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "",
       "league": {
        "id": 200,
@@ -878,13 +1105,16 @@
        "ar": "Moghreb Tetouan",
        "logo": "https://media.api-sports.io/football/teams/965.png"
       },
-      "goals": null
+      "goals": [
+       1,
+       0
+      ]
      },
      {
       "id": 1657500,
       "date": "2026-12-23T23:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "Rabat",
       "league": {
        "id": 200,
@@ -905,308 +1135,9 @@
        "ar": "Amal Tiznit",
        "logo": "https://media.api-sports.io/football/teams/18753.png"
       },
-      "goals": null
-     }
-    ]
-   }
-  ]
- },
- "yesterday": {
-  "date": "2026-12-22",
-  "groups": [
-   {
-    "league": {
-     "id": 308,
-     "name": "Division 1",
-     "logo": "https://media.api-sports.io/football/leagues/308.png"
-    },
-    "matches": [
-     {
-      "id": 1604099,
-      "date": "2026-12-22T15:15:00+03:00",
-      "status": "FT",
-      "elapsed": 90,
-      "venue": "Buraidah",
-      "league": {
-       "id": 308,
-       "name": "Division 1",
-       "country": "Saudi-Arabia",
-       "logo": "https://media.api-sports.io/football/leagues/308.png",
-       "round": "Regular Season - 16"
-      },
-      "home": {
-       "id": 2935,
-       "name": "Al-Raed",
-       "ar": "الرائد",
-       "logo": "https://media.api-sports.io/football/teams/2935.png"
-      },
-      "away": {
-       "id": 10507,
-       "name": "Al Jandal",
-       "ar": "الجندل",
-       "logo": "https://media.api-sports.io/football/teams/10507.png"
-      },
       "goals": [
        2,
-       1
-      ]
-     },
-     {
-      "id": 1604103,
-      "date": "2026-12-22T15:15:00+03:00",
-      "status": "FT",
-      "elapsed": 90,
-      "venue": "Al Zulfi Club Stadium",
-      "league": {
-       "id": 308,
-       "name": "Division 1",
-       "country": "Saudi-Arabia",
-       "logo": "https://media.api-sports.io/football/leagues/308.png",
-       "round": "Regular Season - 16"
-      },
-      "home": {
-       "id": 10524,
-       "name": "Al Zulfi",
-       "ar": "الزلفي",
-       "logo": "https://media.api-sports.io/football/teams/10524.png"
-      },
-      "away": {
-       "id": 2977,
-       "name": "Al Okhdood",
-       "ar": "الأخدود",
-       "logo": "https://media.api-sports.io/football/teams/2977.png"
-      },
-      "goals": [
-       3,
-       2
-      ]
-     },
-     {
-      "id": 1604105,
-      "date": "2026-12-22T18:25:00+03:00",
-      "status": "FT",
-      "elapsed": 90,
-      "venue": "Jeddah",
-      "league": {
-       "id": 308,
-       "name": "Division 1",
-       "country": "Saudi-Arabia",
-       "logo": "https://media.api-sports.io/football/leagues/308.png",
-       "round": "Regular Season - 16"
-      },
-      "home": {
-       "id": 2947,
-       "name": "Jeddah Club",
-       "ar": "جدة",
-       "logo": "https://media.api-sports.io/football/teams/2947.png"
-      },
-      "away": {
-       "id": 10503,
-       "name": "Al Anwar",
-       "ar": "الأنوار",
-       "logo": "https://media.api-sports.io/football/teams/10503.png"
-      },
-      "goals": [
-       2,
-       1
-      ]
-     }
-    ]
-   },
-   {
-    "league": {
-     "id": 233,
-     "name": "Premier League",
-     "logo": "https://media.api-sports.io/football/leagues/233.png"
-    },
-    "matches": [
-     {
-      "id": 1612309,
-      "date": "2026-12-22T18:00:00+03:00",
-      "status": "FT",
-      "elapsed": 90,
-      "venue": "Alexandria",
-      "league": {
-       "id": 233,
-       "name": "Premier League",
-       "country": "Egypt",
-       "logo": "https://media.api-sports.io/football/leagues/233.png",
-       "round": "Regular Season - 12"
-      },
-      "home": {
-       "id": 15731,
-       "name": "Abu Qair Semad",
-       "ar": "Abu Qair Semad",
-       "logo": "https://media.api-sports.io/football/teams/15731.png"
-      },
-      "away": {
-       "id": 1046,
-       "name": "Wadi Degla",
-       "ar": "Wadi Degla",
-       "logo": "https://media.api-sports.io/football/teams/1046.png"
-      },
-      "goals": [
-       0,
        0
-      ]
-     },
-     {
-      "id": 1612310,
-      "date": "2026-12-22T18:00:00+03:00",
-      "status": "FT",
-      "elapsed": 90,
-      "venue": "Asyut",
-      "league": {
-       "id": 233,
-       "name": "Premier League",
-       "country": "Egypt",
-       "logo": "https://media.api-sports.io/football/leagues/233.png",
-       "round": "Regular Season - 12"
-      },
-      "home": {
-       "id": 18021,
-       "name": "Asyut Petrol",
-       "ar": "Asyut Petrol",
-       "logo": "https://media.api-sports.io/football/teams/18021.png"
-      },
-      "away": {
-       "id": 1037,
-       "name": "Enppi",
-       "ar": "Enppi",
-       "logo": "https://media.api-sports.io/football/teams/1037.png"
-      },
-      "goals": [
-       1,
-       2
-      ]
-     },
-     {
-      "id": 1612311,
-      "date": "2026-12-22T21:00:00+03:00",
-      "status": "FT",
-      "elapsed": 90,
-      "venue": "Great Mahale",
-      "league": {
-       "id": 233,
-       "name": "Premier League",
-       "country": "Egypt",
-       "logo": "https://media.api-sports.io/football/leagues/233.png",
-       "round": "Regular Season - 12"
-      },
-      "home": {
-       "id": 13819,
-       "name": "Ghazl El Mehalla",
-       "ar": "Ghazl El Mehalla",
-       "logo": "https://media.api-sports.io/football/teams/13819.png"
-      },
-      "away": {
-       "id": 1575,
-       "name": "El Mokawloon",
-       "ar": "El Mokawloon",
-       "logo": "https://media.api-sports.io/football/teams/1575.png"
-      },
-      "goals": [
-       1,
-       1
-      ]
-     },
-     {
-      "id": 1612312,
-      "date": "2026-12-22T21:00:00+03:00",
-      "status": "FT",
-      "elapsed": 90,
-      "venue": "Suez",
-      "league": {
-       "id": 233,
-       "name": "Premier League",
-       "country": "Egypt",
-       "logo": "https://media.api-sports.io/football/leagues/233.png",
-       "round": "Regular Season - 12"
-      },
-      "home": {
-       "id": 15570,
-       "name": "National Bank of Egypt",
-       "ar": "National Bank of Egypt",
-       "logo": "https://media.api-sports.io/football/teams/15570.png"
-      },
-      "away": {
-       "id": 13822,
-       "name": "Olympic El Qanah",
-       "ar": "Olympic El Qanah",
-       "logo": "https://media.api-sports.io/football/teams/13822.png"
-      },
-      "goals": [
-       2,
-       2
-      ]
-     }
-    ]
-   },
-   {
-    "league": {
-     "id": 94,
-     "name": "Primeira Liga",
-     "logo": "https://media.api-sports.io/football/leagues/94.png"
-    },
-    "matches": [
-     {
-      "id": 1575574,
-      "date": "2026-12-22T21:45:00+03:00",
-      "status": "FT",
-      "elapsed": 90,
-      "venue": "Braga",
-      "league": {
-       "id": 94,
-       "name": "Primeira Liga",
-       "country": "Portugal",
-       "logo": "https://media.api-sports.io/football/leagues/94.png",
-       "round": "Regular Season - 15"
-      },
-      "home": {
-       "id": 217,
-       "name": "SC Braga",
-       "ar": "SC Braga",
-       "logo": "https://media.api-sports.io/football/teams/217.png"
-      },
-      "away": {
-       "id": 238,
-       "name": "Academico Viseu",
-       "ar": "Academico Viseu",
-       "logo": "https://media.api-sports.io/football/teams/238.png"
-      },
-      "goals": [
-       3,
-       2
-      ]
-     },
-     {
-      "id": 1575580,
-      "date": "2026-12-22T23:45:00+03:00",
-      "status": "FT",
-      "elapsed": 90,
-      "venue": "Lisbon",
-      "league": {
-       "id": 94,
-       "name": "Primeira Liga",
-       "country": "Portugal",
-       "logo": "https://media.api-sports.io/football/leagues/94.png",
-       "round": "Regular Season - 15"
-      },
-      "home": {
-       "id": 228,
-       "name": "Sporting CP",
-       "ar": "سبورتينغ لشبونة",
-       "logo": "https://media.api-sports.io/football/teams/228.png"
-      },
-      "away": {
-       "id": 230,
-       "name": "Estoril",
-       "ar": "Estoril",
-       "logo": "https://media.api-sports.io/football/teams/230.png"
-      },
-      "goals": [
-       3,
-       1
       ]
      }
     ]
@@ -2461,54 +2392,27 @@
  },
  "errors": [
   {
-   "endpoint": "status",
-   "params": {},
-   "error": [
-    "You have reached the request limit for the day, Go to https://dashboard.api-football.com to upgrade your plan."
-   ]
-  },
-  {
-   "endpoint": "fixtures",
-   "params": {
-    "date": "2026-12-24",
-    "timezone": "Asia/Riyadh"
-   },
-   "error": [
-    "You have reached the request limit for the day, Go to https://dashboard.api-football.com to upgrade your plan."
-   ]
-  },
-  {
-   "endpoint": "fixtures",
-   "params": {
-    "date": "2026-12-23",
-    "timezone": "Asia/Riyadh"
-   },
-   "error": [
-    "You have reached the request limit for the day, Go to https://dashboard.api-football.com to upgrade your plan."
-   ]
-  },
-  {
    "endpoint": "fixtures",
    "params": {
     "date": "2026-12-14",
     "timezone": "Asia/Riyadh"
    },
    "error": [
-    "Free plans do not have access to this date, try from 2026-12-22 to 2026-12-24."
+    "Free plans do not have access to this date, try from 2026-12-23 to 2026-12-25."
    ]
   },
   {
    "endpoint": "fixtures",
    "params": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "timezone": "Asia/Riyadh"
    },
    "error": [
-    "Free plans do not have access to this date, try from 2026-12-22 to 2026-12-24."
+    "Free plans do not have access to this date, try from 2026-12-23 to 2026-12-25."
    ]
   }
  ],
- "requests": 5,
+ "requests": 6,
  "plan": "Pro",
  "archiveComplete": false
 }
