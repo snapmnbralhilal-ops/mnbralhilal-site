@@ -5,6 +5,7 @@ const MAX_GAME = 300;      // أعلى نقاط ممكنة لأي لعبة
 const BURST = 600, RATE = 4; // حد السرعة: رصيد 600 ويزيد 4 نقاط بالثانية
 const DAY_MAX = 5000;      // أعلى نقاط للاعب في اليوم
 const TOP = 50;
+const GENS = 4;            // عدد الأجيال، نفس ترتيب GENS في الصفحة
 const BAD = /(^|\s)(ال)?(كس|كسك|كسمك|زب|زبي|طيز|زق)(\s|$)|كس\s*ام|شرموط|قحب|منيوك|منيك|نيك\s*ام|عرص|fuck|shit|bitch|dick|porn|\bsex/i;
 
 const riyadh = (t = Date.now()) => new Date(t + 3 * 3600e3).toISOString();
@@ -45,7 +46,7 @@ export class Board extends DurableObject {
     this.q(`CREATE TABLE IF NOT EXISTS ev(id TEXT PRIMARY KEY, at INTEGER) WITHOUT ROWID`);
   }
   season() { return riyadh().slice(0, 7); }
-  gens(s) { const g = [0, 0, 0]; this.q(`SELECT g,pts FROM gen WHERE season=?`, s).forEach((r) => (g[r.g] = r.pts)); return g; }
+  gens(s) { const g = Array(GENS).fill(0); this.q(`SELECT g,pts FROM gen WHERE season=?`, s).forEach((r) => (g[r.g] = r.pts)); return g; }
   /* الترتيب محفوظ في الذاكرة ويتحدث كل 10 ثواني أو لما تتغير نقاط أحد */
   board(s) {
     const c = this.tops[s];
@@ -64,7 +65,7 @@ export class Board extends DurableObject {
     for (const e of evs) {
       if (!e || !/^[0-9a-f]{16}$/.test(e.id || "")) continue;
       done.push(e.id);
-      const want = Math.floor(Number(e.xp)), g = [0, 1, 2].includes(e.g) ? e.g : null;
+      const want = Math.floor(Number(e.xp)), g = Number.isInteger(e.g) && e.g >= 0 && e.g < GENS ? e.g : null;
       if (!(want > 0) || want > MAX_GAME) continue;
       if (this.q(`SELECT 1 FROM ev WHERE id=?`, e.id).length) continue;
       let p = this.q(`SELECT tok,tokAt,day,dayPts FROM player WHERE id=?`, id)[0];
