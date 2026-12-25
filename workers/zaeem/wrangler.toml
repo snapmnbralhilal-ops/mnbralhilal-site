@@ -1,0 +1,14 @@
+# ترتيب ذاكرة الزعيم (/zaeem/) — يرفعه GitHub تلقائياً (.github/workflows/deploy-zaeem.yml)
+name = "mnbr-zaeem"
+account_id = "9500d0ffd063be8bb000048d1c6c2c75"
+main = "worker.js"
+compatibility_date = "2024-09-01"
+workers_dev = true
+
+[[durable_objects.bindings]]
+name = "BOARD"
+class_name = "Board"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Board"]
