@@ -77,7 +77,7 @@ export class Board extends DurableObject {
       if (!add) continue;
       this.q(`INSERT INTO score(season,id,pts,at) VALUES(?,?,?,?) ON CONFLICT(season,id) DO UPDATE SET pts=pts+excluded.pts,at=excluded.at`, s, id, add, now);
       if (g !== null) this.q(`INSERT INTO gen(season,g,pts) VALUES(?,?,?) ON CONFLICT(season,g) DO UPDATE SET pts=pts+excluded.pts`, s, g, add);
-      this.dirty();
+      this.dirty(!this.tops[s]?.pos.has(id)); // لاعب جديد يظهر فورًا
     }
     if (done.length && this.pruned !== day) { this.pruned = day; this.q(`DELETE FROM ev WHERE at<?`, now - 14 * 864e5); }
     return { ...this.state(id), done };
