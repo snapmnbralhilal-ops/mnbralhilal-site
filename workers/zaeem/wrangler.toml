@@ -12,3 +12,12 @@ class_name = "Board"
 [[migrations]]
 tag = "v1"
 new_sqlite_classes = ["Board"]
+
+# التحدي المباشر بين شخصين
+[[durable_objects.bindings]]
+name = "ARENA"
+class_name = "Arena"
+
+[[migrations]]
+tag = "v2"
+new_sqlite_classes = ["Arena"]

@@ -13,6 +13,8 @@ const prevSeason = (s) => { const [y, m] = s.split("-").map(Number); return new 
 const cleanNick = (v) => String(v || "").normalize("NFC").replace(/[\u0640\u064B-\u0652\u200B-\u200F\u202A-\u202E\u2066-\u2069]/g, "").trim().replace(/\s+/g, " ");
 const nickKey = (n) => n.toLowerCase().replace(/[أإآ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه").replace(/[\s_.\-]/g, "");
 
+export const playerId = async (k) => [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode("zaeem:" + k)))].slice(0, 16).map((x) => x.toString(16).padStart(2, "0")).join("");
+
 export default {
   async fetch(req, env) {
     const o = req.headers.get("origin"), ok = ORIGINS.includes(o) || env.DEV === "1";
@@ -21,13 +23,18 @@ export default {
     const url = new URL(req.url), db = env.BOARD.get(env.BOARD.idFromName("board"));
     try {
       if (req.method === "GET" && url.pathname === "/health") return out(await db.health());
+      if (url.pathname === "/ws") {
+        if (!ok) return out({ error: "origin" }, 403);
+        if (req.headers.get("upgrade") !== "websocket") return out({ error: "upgrade" }, 426);
+        return env.ARENA.get(env.ARENA.idFromName("arena")).fetch(req);
+      }
       if (req.method !== "POST") return out({ error: "not-found" }, 404);
       if (!ok) return out({ error: "origin" }, 403);
       const raw = await req.text();
       if (raw.length > 6000) return out({ error: "too-big" }, 413);
       let b; try { b = JSON.parse(raw); } catch { return out({ error: "bad-json" }, 400); }
       if (!/^[0-9a-f]{32}$/.test(b?.k || "")) return out({ error: "bad-key" }, 400);
-      const id = [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode("zaeem:" + b.k)))].slice(0, 16).map((x) => x.toString(16).padStart(2, "0")).join("");
+      const id = await playerId(b.k);
       if (url.pathname === "/sync") return out(await db.sync(id, Array.isArray(b.ev) ? b.ev.slice(0, 20) : []));
       if (url.pathname === "/nick") { const r = await db.nick(id, b.nick); return out(r, r.error ? 409 : 200); }
       if (url.pathname === "/forget") return out(await db.forget(id));
@@ -37,6 +44,7 @@ export default {
 };
 
 import { DurableObject } from "cloudflare:workers";
+export { Arena } from "./arena.js";
 export class Board extends DurableObject {
   constructor(ctx, env) {
     super(ctx, env); this.q = (s, ...a) => ctx.storage.sql.exec(s, ...a).toArray(); this.tops = {};
@@ -92,5 +100,6 @@ export class Board extends DurableObject {
   }
   /* يمسح اللاعب واسمه. نقاطه اللي راحت لجيله تبقى للجيل */
   forget(id) { this.q(`DELETE FROM score WHERE id=?`, id); this.q(`DELETE FROM player WHERE id=?`, id); this.tops = {}; return { ok: true }; }
+  nickOf(id) { return this.q(`SELECT nick FROM player WHERE id=?`, id)[0]?.nick || null; }
   health() { const s = this.season(); return { ok: true, season: s, gens: this.gens(s), players: this.q(`SELECT COUNT(*) n FROM score WHERE season=?`, s)[0].n }; }
 }
