@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:48:14.198Z",
+ "updated": "2026-12-26T22:29:24.817Z",
  "hilal": {
   "teamId": 2932,
   "upcoming": [
@@ -4018,7 +4018,7 @@
   {
    "endpoint": "fixtures",
    "params": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "timezone": "Asia/Riyadh"
    },
    "error": [
@@ -4028,7 +4028,7 @@
   {
    "endpoint": "fixtures",
    "params": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "timezone": "Asia/Riyadh"
    },
    "error": [
@@ -4048,11 +4048,11 @@
   {
    "endpoint": "fixtures",
    "params": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "timezone": "Asia/Riyadh"
    },
    "error": [
-    "You have reached the request limit for the day, Go to https://dashboard.api-football.com to upgrade your plan."
+    "Free plans do not have access to this date, try from 2026-12-25 to 2026-12-27."
    ]
   }
  ],
