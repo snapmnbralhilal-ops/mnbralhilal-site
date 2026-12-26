@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:56:34.169Z",
+ "updated": "2026-12-26T00:56:25.467Z",
  "hilal": {
   "teamId": 2932,
   "upcoming": [
@@ -497,20 +497,313 @@
   },
   {
    "tag": "عالمي",
-   "title": "النصر الإماراتي يفوز على Khorfakkan 3-1",
+   "title": "الجزيرة يفوز على Al-Dhafra 2-0",
    "body": "في دوري أدنوك الإماراتي.",
    "link": "#today"
   },
   {
    "tag": "عالمي",
-   "title": "60 مباراة اليوم في أبرز الدوريات",
-   "body": "أبرزها في دوري أدنوك الإماراتي.",
+   "title": "10 مباريات اليوم في أبرز الدوريات",
+   "body": "أبرزها في الدوري الإنجليزي.",
    "link": "#today"
   }
  ],
  "teamName": "الهلال",
  "season": 2026,
  "today": {
+  "date": "2026-12-26",
+  "groups": [
+   {
+    "league": {
+     "id": 39,
+     "name": "Premier League",
+     "logo": "https://media.api-sports.io/football/leagues/39.png"
+    },
+    "matches": [
+     {
+      "id": 1557527,
+      "date": "2026-12-26T15:30:00+03:00",
+      "status": "NS",
+      "elapsed": null,
+      "venue": "Birmingham",
+      "league": {
+       "id": 39,
+       "name": "Premier League",
+       "country": "England",
+       "logo": "https://media.api-sports.io/football/leagues/39.png",
+       "round": "Regular Season - 17"
+      },
+      "home": {
+       "id": 66,
+       "name": "Aston Villa",
+       "ar": "أستون فيلا",
+       "logo": "https://media.api-sports.io/football/teams/66.png"
+      },
+      "away": {
+       "id": 63,
+       "name": "Leeds",
+       "ar": "ليدز",
+       "logo": "https://media.api-sports.io/football/teams/63.png"
+      },
+      "goals": null
+     },
+     {
+      "id": 1557530,
+      "date": "2026-12-26T18:00:00+03:00",
+      "status": "NS",
+      "elapsed": null,
+      "venue": "Liverpool",
+      "league": {
+       "id": 39,
+       "name": "Premier League",
+       "country": "England",
+       "logo": "https://media.api-sports.io/football/leagues/39.png",
+       "round": "Regular Season - 17"
+      },
+      "home": {
+       "id": 45,
+       "name": "Everton",
+       "ar": "إيفرتون",
+       "logo": "https://media.api-sports.io/football/teams/45.png"
+      },
+      "away": {
+       "id": 746,
+       "name": "Sunderland",
+       "ar": "سندرلاند",
+       "logo": "https://media.api-sports.io/football/teams/746.png"
+      },
+      "goals": null
+     },
+     {
+      "id": 1557531,
+      "date": "2026-12-26T18:00:00+03:00",
+      "status": "NS",
+      "elapsed": null,
+      "venue": "London",
+      "league": {
+       "id": 39,
+       "name": "Premier League",
+       "country": "England",
+       "logo": "https://media.api-sports.io/football/leagues/39.png",
+       "round": "Regular Season - 17"
+      },
+      "home": {
+       "id": 36,
+       "name": "Fulham",
+       "ar": "فولهام",
+       "logo": "https://media.api-sports.io/football/teams/36.png"
+      },
+      "away": {
+       "id": 51,
+       "name": "Brighton",
+       "ar": "برايتون",
+       "logo": "https://media.api-sports.io/football/teams/51.png"
+      },
+      "goals": null
+     },
+     {
+      "id": 1557533,
+      "date": "2026-12-26T18:00:00+03:00",
+      "status": "NS",
+      "elapsed": null,
+      "venue": "Ipswich",
+      "league": {
+       "id": 39,
+       "name": "Premier League",
+       "country": "England",
+       "logo": "https://media.api-sports.io/football/leagues/39.png",
+       "round": "Regular Season - 17"
+      },
+      "home": {
+       "id": 57,
+       "name": "Ipswich",
+       "ar": "إبسويتش",
+       "logo": "https://media.api-sports.io/football/teams/57.png"
+      },
+      "away": {
+       "id": 55,
+       "name": "Brentford",
+       "ar": "برينتفورد",
+       "logo": "https://media.api-sports.io/football/teams/55.png"
+      },
+      "goals": null
+     },
+     {
+      "id": 1557536,
+      "date": "2026-12-26T18:00:00+03:00",
+      "status": "NS",
+      "elapsed": null,
+      "venue": "London",
+      "league": {
+       "id": 39,
+       "name": "Premier League",
+       "country": "England",
+       "logo": "https://media.api-sports.io/football/leagues/39.png",
+       "round": "Regular Season - 17"
+      },
+      "home": {
+       "id": 47,
+       "name": "Tottenham",
+       "ar": "توتنهام",
+       "logo": "https://media.api-sports.io/football/teams/47.png"
+      },
+      "away": {
+       "id": 35,
+       "name": "Bournemouth",
+       "ar": "بورنموث",
+       "logo": "https://media.api-sports.io/football/teams/35.png"
+      },
+      "goals": null
+     },
+     {
+      "id": 1557532,
+      "date": "2026-12-26T20:30:00+03:00",
+      "status": "NS",
+      "elapsed": null,
+      "venue": "Hull",
+      "league": {
+       "id": 39,
+       "name": "Premier League",
+       "country": "England",
+       "logo": "https://media.api-sports.io/football/leagues/39.png",
+       "round": "Regular Season - 17"
+      },
+      "home": {
+       "id": 64,
+       "name": "Hull City",
+       "ar": "هال سيتي",
+       "logo": "https://media.api-sports.io/football/teams/64.png"
+      },
+      "away": {
+       "id": 40,
+       "name": "Liverpool",
+       "ar": "ليفربول",
+       "logo": "https://media.api-sports.io/football/teams/40.png"
+      },
+      "goals": null
+     },
+     {
+      "id": 1557535,
+      "date": "2026-12-26T23:00:00+03:00",
+      "status": "NS",
+      "elapsed": null,
+      "venue": "Newcastle upon Tyne",
+      "league": {
+       "id": 39,
+       "name": "Premier League",
+       "country": "England",
+       "logo": "https://media.api-sports.io/football/leagues/39.png",
+       "round": "Regular Season - 17"
+      },
+      "home": {
+       "id": 34,
+       "name": "Newcastle",
+       "ar": "نيوكاسل",
+       "logo": "https://media.api-sports.io/football/teams/34.png"
+      },
+      "away": {
+       "id": 50,
+       "name": "Manchester City",
+       "ar": "مانشستر سيتي",
+       "logo": "https://media.api-sports.io/football/teams/50.png"
+      },
+      "goals": null
+     }
+    ]
+   },
+   {
+    "league": {
+     "id": 200,
+     "name": "Botola Pro",
+     "logo": "https://media.api-sports.io/football/leagues/200.png"
+    },
+    "matches": [
+     {
+      "id": 1657503,
+      "date": "2026-12-26T19:00:00+03:00",
+      "status": "NS",
+      "elapsed": null,
+      "venue": "Rabat",
+      "league": {
+       "id": 200,
+       "name": "Botola Pro",
+       "country": "Morocco",
+       "logo": "https://media.api-sports.io/football/leagues/200.png",
+       "round": "Regular Season - 12"
+      },
+      "home": {
+       "id": 14806,
+       "name": "UTS Rabat",
+       "ar": "UTS Rabat",
+       "logo": "https://media.api-sports.io/football/teams/14806.png"
+      },
+      "away": {
+       "id": 3449,
+       "name": "CR Khemis Zemamra",
+       "ar": "CR Khemis Zemamra",
+       "logo": "https://media.api-sports.io/football/teams/3449.png"
+      },
+      "goals": null
+     },
+     {
+      "id": 1657504,
+      "date": "2026-12-26T21:00:00+03:00",
+      "status": "NS",
+      "elapsed": null,
+      "venue": "Tetouan",
+      "league": {
+       "id": 200,
+       "name": "Botola Pro",
+       "country": "Morocco",
+       "logo": "https://media.api-sports.io/football/leagues/200.png",
+       "round": "Regular Season - 12"
+      },
+      "home": {
+       "id": 965,
+       "name": "Moghreb Tetouan",
+       "ar": "Moghreb Tetouan",
+       "logo": "https://media.api-sports.io/football/teams/965.png"
+      },
+      "away": {
+       "id": 969,
+       "name": "FAR Rabat",
+       "ar": "FAR Rabat",
+       "logo": "https://media.api-sports.io/football/teams/969.png"
+      },
+      "goals": null
+     },
+     {
+      "id": 1657505,
+      "date": "2026-12-26T23:00:00+03:00",
+      "status": "NS",
+      "elapsed": null,
+      "venue": "Meknes",
+      "league": {
+       "id": 200,
+       "name": "Botola Pro",
+       "country": "Morocco",
+       "logo": "https://media.api-sports.io/football/leagues/200.png",
+       "round": "Regular Season - 12"
+      },
+      "home": {
+       "id": 22218,
+       "name": "CODM Meknès",
+       "ar": "CODM Meknès",
+       "logo": "https://media.api-sports.io/football/teams/22218.png"
+      },
+      "away": {
+       "id": 3453,
+       "name": "Maghreb Fès",
+       "ar": "Maghreb Fès",
+       "logo": "https://media.api-sports.io/football/teams/3453.png"
+      },
+      "goals": null
+     }
+    ]
+   }
+  ]
+ },
+ "yesterday": {
   "date": "2026-12-25",
   "groups": [
    {
@@ -523,8 +816,8 @@
      {
       "id": 1643086,
       "date": "2026-12-25T15:50:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "Abu Dhabi",
       "league": {
        "id": 301,
@@ -545,13 +838,16 @@
        "ar": "Al-Dhafra",
        "logo": "https://media.api-sports.io/football/teams/2873.png"
       },
-      "goals": null
+      "goals": [
+       2,
+       0
+      ]
      },
      {
       "id": 1643087,
       "date": "2026-12-25T18:35:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "Dubai",
       "league": {
        "id": 301,
@@ -572,7 +868,10 @@
        "ar": "الوحدة",
        "logo": "https://media.api-sports.io/football/teams/2875.png"
       },
-      "goals": null
+      "goals": [
+       1,
+       2
+      ]
      }
     ]
    },
@@ -586,8 +885,8 @@
      {
       "id": 1657502,
       "date": "2026-12-25T19:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "Marrakech",
       "league": {
        "id": 200,
@@ -608,7 +907,10 @@
        "ar": "FUS Rabat",
        "logo": "https://media.api-sports.io/football/teams/977.png"
       },
-      "goals": null
+      "goals": [
+       0,
+       0
+      ]
      }
     ]
    },
@@ -622,8 +924,8 @@
      {
       "id": 1611466,
       "date": "2026-12-25T20:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "Algiers",
       "league": {
        "id": 186,
@@ -644,7 +946,10 @@
        "ar": "مولودية الجزائر",
        "logo": "https://media.api-sports.io/football/teams/906.png"
       },
-      "goals": null
+      "goals": [
+       2,
+       0
+      ]
      }
     ]
    },
@@ -658,9 +963,9 @@
      {
       "id": 1659786,
       "date": "2026-12-25T17:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
-      "venue": "",
+      "status": "FT",
+      "elapsed": 90,
+      "venue": "Annaba",
       "league": {
        "id": 187,
        "name": "Ligue 2",
@@ -680,14 +985,17 @@
        "ar": "MSP Batna",
        "logo": "https://media.api-sports.io/football/teams/10712.png"
       },
-      "goals": null
+      "goals": [
+       0,
+       0
+      ]
      },
      {
       "id": 1659787,
       "date": "2026-12-25T17:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
-      "venue": "",
+      "status": "FT",
+      "elapsed": 90,
+      "venue": "Seffouhi Stadium (Batna)",
       "league": {
        "id": 187,
        "name": "Ligue 2",
@@ -707,13 +1015,16 @@
        "ar": "CR Béni Thour",
        "logo": "https://media.api-sports.io/football/teams/10735.png"
       },
-      "goals": null
+      "goals": [
+       2,
+       1
+      ]
      },
      {
       "id": 1659788,
       "date": "2026-12-25T17:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "",
       "league": {
        "id": 187,
@@ -734,14 +1045,17 @@
        "ar": "MO Bejaia",
        "logo": "https://media.api-sports.io/football/teams/920.png"
       },
-      "goals": null
+      "goals": [
+       0,
+       0
+      ]
      },
      {
       "id": 1659789,
       "date": "2026-12-25T17:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
-      "venue": "",
+      "status": "FT",
+      "elapsed": 90,
+      "venue": "Meflah Aoued Stadium",
       "league": {
        "id": 187,
        "name": "Ligue 2",
@@ -761,14 +1075,17 @@
        "ar": "Taghit",
        "logo": "https://media.api-sports.io/football/teams/28238.png"
       },
-      "goals": null
+      "goals": [
+       5,
+       0
+      ]
      },
      {
       "id": 1659791,
       "date": "2026-12-25T17:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
-      "venue": "",
+      "status": "FT",
+      "elapsed": 90,
+      "venue": "Omar Ben Rabah Stadium",
       "league": {
        "id": 187,
        "name": "Ligue 2",
@@ -788,13 +1105,16 @@
        "ar": "ASM Oran",
        "logo": "https://media.api-sports.io/football/teams/924.png"
       },
-      "goals": null
+      "goals": [
+       0,
+       0
+      ]
      },
      {
       "id": 1659792,
       "date": "2026-12-25T17:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "",
       "league": {
        "id": 187,
@@ -815,13 +1135,16 @@
        "ar": "Nrb Beni Oulbene",
        "logo": "https://media.api-sports.io/football/teams/26608.png"
       },
-      "goals": null
+      "goals": [
+       3,
+       1
+      ]
      },
      {
       "id": 1659793,
       "date": "2026-12-25T17:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "",
       "league": {
        "id": 187,
@@ -842,14 +1165,17 @@
        "ar": "Tiaret",
        "logo": "https://media.api-sports.io/football/teams/10786.png"
       },
-      "goals": null
+      "goals": [
+       1,
+       0
+      ]
      },
      {
       "id": 1659794,
       "date": "2026-12-25T17:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
-      "venue": "",
+      "status": "FT",
+      "elapsed": 90,
+      "venue": "Sidi Ali Communal Stadium",
       "league": {
        "id": 187,
        "name": "Ligue 2",
@@ -869,14 +1195,17 @@
        "ar": "RC Arba",
        "logo": "https://media.api-sports.io/football/teams/937.png"
       },
-      "goals": null
+      "goals": [
+       3,
+       0
+      ]
      },
      {
       "id": 1659795,
       "date": "2026-12-25T17:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
-      "venue": "",
+      "status": "FT",
+      "elapsed": 90,
+      "venue": "Algiers",
       "league": {
        "id": 187,
        "name": "Ligue 2",
@@ -896,13 +1225,16 @@
        "ar": "NC Magra",
        "logo": "https://media.api-sports.io/football/teams/1071.png"
       },
-      "goals": null
+      "goals": [
+       4,
+       1
+      ]
      },
      {
       "id": 1659796,
       "date": "2026-12-25T17:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "",
       "league": {
        "id": 187,
@@ -923,14 +1255,17 @@
        "ar": "RC Kouba",
        "logo": "https://media.api-sports.io/football/teams/935.png"
       },
-      "goals": null
+      "goals": [
+       0,
+       1
+      ]
      },
      {
       "id": 1659797,
       "date": "2026-12-25T17:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
-      "venue": "",
+      "status": "FT",
+      "elapsed": 90,
+      "venue": "Algiers",
       "league": {
        "id": 187,
        "name": "Ligue 2",
@@ -950,14 +1285,17 @@
        "ar": "MO Constantine",
        "logo": "https://media.api-sports.io/football/teams/10713.png"
       },
-      "goals": null
+      "goals": [
+       2,
+       0
+      ]
      },
      {
       "id": 1659798,
       "date": "2026-12-25T17:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
-      "venue": "",
+      "status": "FT",
+      "elapsed": 90,
+      "venue": "Teleghma",
       "league": {
        "id": 187,
        "name": "Ligue 2",
@@ -977,14 +1315,17 @@
        "ar": "IRB Nezla",
        "logo": "https://media.api-sports.io/football/teams/20696.png"
       },
-      "goals": null
+      "goals": [
+       1,
+       0
+      ]
      },
      {
       "id": 1659799,
       "date": "2026-12-25T17:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
-      "venue": "",
+      "status": "FT",
+      "elapsed": 90,
+      "venue": "Tlemcen",
       "league": {
        "id": 187,
        "name": "Ligue 2",
@@ -1004,14 +1345,17 @@
        "ar": "WA Mostaganem",
        "logo": "https://media.api-sports.io/football/teams/20703.png"
       },
-      "goals": null
+      "goals": [
+       2,
+       1
+      ]
      },
      {
       "id": 1659800,
       "date": "2026-12-25T17:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
-      "venue": "",
+      "status": "FT",
+      "elapsed": 90,
+      "venue": "Oum El Bouaghi",
       "league": {
        "id": 187,
        "name": "Ligue 2",
@@ -1031,14 +1375,17 @@
        "ar": "Azazga",
        "logo": "https://media.api-sports.io/football/teams/10810.png"
       },
-      "goals": null
+      "goals": [
+       1,
+       1
+      ]
      },
      {
       "id": 1659801,
       "date": "2026-12-25T17:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
-      "venue": "",
+      "status": "FT",
+      "elapsed": 90,
+      "venue": "Frères Brakni Stadium",
       "league": {
        "id": 187,
        "name": "Ligue 2",
@@ -1058,7 +1405,10 @@
        "ar": "El Bayadh",
        "logo": "https://media.api-sports.io/football/teams/10743.png"
       },
-      "goals": null
+      "goals": [
+       2,
+       0
+      ]
      }
     ]
    },
@@ -1072,9 +1422,9 @@
      {
       "id": 1607500,
       "date": "2026-12-25T16:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
-      "venue": "Stade Olympique Hammadi Agrebi",
+      "status": "FT",
+      "elapsed": 90,
+      "venue": "Bizerte",
       "league": {
        "id": 202,
        "name": "Ligue 1",
@@ -1094,13 +1444,16 @@
        "ar": "Progrès Sakiet Eddaïer",
        "logo": "https://media.api-sports.io/football/teams/13358.png"
       },
-      "goals": null
+      "goals": [
+       0,
+       0
+      ]
      },
      {
       "id": 1607505,
       "date": "2026-12-25T16:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "Le Bardo",
       "league": {
        "id": 202,
@@ -1121,7 +1474,10 @@
        "ar": "Jeunesse Sportive Omrane",
        "logo": "https://media.api-sports.io/football/teams/18284.png"
       },
-      "goals": null
+      "goals": [
+       1,
+       0
+      ]
      }
     ]
    },
@@ -1135,9 +1491,9 @@
      {
       "id": 1649626,
       "date": "2026-12-25T14:30:00+03:00",
-      "status": "NS",
-      "elapsed": null,
-      "venue": "Vatani Stadium",
+      "status": "FT",
+      "elapsed": 90,
+      "venue": "Qaemshahr",
       "league": {
        "id": 290,
        "name": "Persian Gulf Pro League",
@@ -1157,14 +1513,17 @@
        "ar": "Sanat Naft",
        "logo": "https://media.api-sports.io/football/teams/2743.png"
       },
-      "goals": null
+      "goals": [
+       2,
+       2
+      ]
      },
      {
       "id": 1649627,
       "date": "2026-12-25T15:45:00+03:00",
-      "status": "NS",
-      "elapsed": null,
-      "venue": "Tehran",
+      "status": "FT",
+      "elapsed": 90,
+      "venue": "Shahr-e Qods",
       "league": {
        "id": 290,
        "name": "Persian Gulf Pro League",
@@ -1184,13 +1543,16 @@
        "ar": "Chadormalu SC",
        "logo": "https://media.api-sports.io/football/teams/20299.png"
       },
-      "goals": null
+      "goals": [
+       1,
+       0
+      ]
      },
      {
       "id": 1649628,
       "date": "2026-12-25T16:30:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "Ahvaz",
       "league": {
        "id": 290,
@@ -1211,7 +1573,10 @@
        "ar": "Gol Gohar",
        "logo": "https://media.api-sports.io/football/teams/2714.png"
       },
-      "goals": null
+      "goals": [
+       0,
+       0
+      ]
      }
     ]
    },
@@ -1225,9 +1590,9 @@
      {
       "id": 1602790,
       "date": "2026-12-25T15:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
-      "venue": "Chai Nat Provincial Stadium",
+      "status": "FT",
+      "elapsed": 90,
+      "venue": "Mueang Chai Nat",
       "league": {
        "id": 297,
        "name": "Thai League 2",
@@ -1247,7 +1612,10 @@
        "ar": "Police Tero",
        "logo": "https://media.api-sports.io/football/teams/2775.png"
       },
-      "goals": null
+      "goals": [
+       2,
+       0
+      ]
      }
     ]
    },
@@ -1261,9 +1629,9 @@
      {
       "id": 1644319,
       "date": "2026-12-25T15:45:00+03:00",
-      "status": "NS",
-      "elapsed": null,
-      "venue": "",
+      "status": "FT",
+      "elapsed": 90,
+      "venue": "Ras al Khaimah",
       "league": {
        "id": 303,
        "name": "Division 1",
@@ -1283,14 +1651,17 @@
        "ar": "Dibba Al Hisn",
        "logo": "https://media.api-sports.io/football/teams/9140.png"
       },
-      "goals": null
+      "goals": [
+       2,
+       2
+      ]
      },
      {
       "id": 1644320,
       "date": "2026-12-25T15:50:00+03:00",
-      "status": "NS",
-      "elapsed": null,
-      "venue": "",
+      "status": "FT",
+      "elapsed": 90,
+      "venue": "Umm Al Quwain",
       "league": {
        "id": 303,
        "name": "Division 1",
@@ -1310,7 +1681,10 @@
        "ar": "Forte Virtus",
        "logo": "https://media.api-sports.io/football/teams/27994.png"
       },
-      "goals": null
+      "goals": [
+       3,
+       1
+      ]
      }
     ]
    },
@@ -1324,9 +1698,9 @@
      {
       "id": 1634515,
       "date": "2026-12-25T14:55:00+03:00",
-      "status": "NS",
-      "elapsed": null,
-      "venue": "",
+      "status": "FT",
+      "elapsed": 90,
+      "venue": "Kobar",
       "league": {
        "id": 309,
        "name": "Division 2",
@@ -1346,13 +1720,16 @@
        "ar": "Al Qalah",
        "logo": "https://media.api-sports.io/football/teams/27477.png"
       },
-      "goals": null
+      "goals": [
+       1,
+       0
+      ]
      },
      {
       "id": 1634517,
       "date": "2026-12-25T15:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "",
       "league": {
        "id": 309,
@@ -1373,14 +1750,17 @@
        "ar": "Arar",
        "logo": "https://media.api-sports.io/football/teams/2973.png"
       },
-      "goals": null
+      "goals": [
+       1,
+       1
+      ]
      },
      {
       "id": 1634518,
       "date": "2026-12-25T15:10:00+03:00",
-      "status": "NS",
-      "elapsed": null,
-      "venue": "",
+      "status": "FT",
+      "elapsed": 90,
+      "venue": "Hafar Al-Batin",
       "league": {
        "id": 309,
        "name": "Division 2",
@@ -1400,13 +1780,16 @@
        "ar": "Al Gottah",
        "logo": "https://media.api-sports.io/football/teams/27475.png"
       },
-      "goals": null
+      "goals": [
+       1,
+       2
+      ]
      },
      {
       "id": 1634521,
       "date": "2026-12-25T15:35:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "",
       "league": {
        "id": 309,
@@ -1427,14 +1810,17 @@
        "ar": "Al Qwarah",
        "logo": "https://media.api-sports.io/football/teams/28335.png"
       },
-      "goals": null
+      "goals": [
+       2,
+       1
+      ]
      },
      {
       "id": 1634519,
       "date": "2026-12-25T15:40:00+03:00",
-      "status": "NS",
-      "elapsed": null,
-      "venue": "",
+      "status": "FT",
+      "elapsed": 90,
+      "venue": "Al Baha",
       "league": {
        "id": 309,
        "name": "Division 2",
@@ -1454,13 +1840,16 @@
        "ar": "Al-Wajj",
        "logo": "https://media.api-sports.io/football/teams/2965.png"
       },
-      "goals": null
+      "goals": [
+       4,
+       0
+      ]
      },
      {
       "id": 1634516,
       "date": "2026-12-25T18:40:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "",
       "league": {
        "id": 309,
@@ -1481,13 +1870,16 @@
        "ar": "Afif",
        "logo": "https://media.api-sports.io/football/teams/2970.png"
       },
-      "goals": null
+      "goals": [
+       1,
+       1
+      ]
      },
      {
       "id": 1634520,
       "date": "2026-12-25T19:20:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "",
       "league": {
        "id": 309,
@@ -1508,7 +1900,10 @@
        "ar": "الصفا",
        "logo": "https://media.api-sports.io/football/teams/2990.png"
       },
-      "goals": null
+      "goals": [
+       3,
+       3
+      ]
      }
     ]
    },
@@ -1522,8 +1917,8 @@
      {
       "id": 1633941,
       "date": "2026-12-25T15:15:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "Hanoi",
       "league": {
        "id": 340,
@@ -1544,7 +1939,10 @@
        "ar": "Bắc Ninh",
        "logo": "https://media.api-sports.io/football/teams/26601.png"
       },
-      "goals": null
+      "goals": [
+       5,
+       2
+      ]
      }
     ]
    },
@@ -1558,8 +1956,8 @@
      {
       "id": 1648063,
       "date": "2026-12-25T15:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "Jerusalem",
       "league": {
        "id": 384,
@@ -1580,13 +1978,16 @@
        "ar": "Hapoel Haifa",
        "logo": "https://media.api-sports.io/football/teams/2253.png"
       },
-      "goals": null
+      "goals": [
+       2,
+       1
+      ]
      },
      {
       "id": 1648064,
       "date": "2026-12-25T15:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "AET",
+      "elapsed": 120,
       "venue": "Tel Aviv",
       "league": {
        "id": 384,
@@ -1607,40 +2008,16 @@
        "ar": "Hapoel Afula",
        "logo": "https://media.api-sports.io/football/teams/4483.png"
       },
-      "goals": null
-     },
-     {
-      "id": 1648066,
-      "date": "2026-12-25T15:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
-      "venue": "Rishon LeZion",
-      "league": {
-       "id": 384,
-       "name": "State Cup",
-       "country": "Israel",
-       "logo": "https://media.api-sports.io/football/leagues/384.png",
-       "round": "Round of 32"
-      },
-      "home": {
-       "id": 4491,
-       "name": "Hapoel Rishon LeZion",
-       "ar": "Hapoel Rishon LeZion",
-       "logo": "https://media.api-sports.io/football/teams/4491.png"
-      },
-      "away": {
-       "id": 4488,
-       "name": "Hapoel Petah Tikva",
-       "ar": "Hapoel Petah Tikva",
-       "logo": "https://media.api-sports.io/football/teams/4488.png"
-      },
-      "goals": null
+      "goals": [
+       0,
+       2
+      ]
      },
      {
       "id": 1648067,
       "date": "2026-12-25T15:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "",
       "league": {
        "id": 384,
@@ -1661,13 +2038,16 @@
        "ar": "Hapoel Ramat Gan",
        "logo": "https://media.api-sports.io/football/teams/4489.png"
       },
-      "goals": null
+      "goals": [
+       0,
+       1
+      ]
      },
      {
       "id": 1648069,
       "date": "2026-12-25T15:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "PEN",
+      "elapsed": 120,
       "venue": "",
       "league": {
        "id": 384,
@@ -1688,13 +2068,16 @@
        "ar": "Ironi Kiryat Shmona",
        "logo": "https://media.api-sports.io/football/teams/4510.png"
       },
-      "goals": null
+      "goals": [
+       1,
+       1
+      ]
      },
      {
       "id": 1648073,
       "date": "2026-12-25T15:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "Bat Yam Toto Stadium",
       "league": {
        "id": 384,
@@ -1715,13 +2098,16 @@
        "ar": "Maccabi Petah Tikva",
        "logo": "https://media.api-sports.io/football/teams/4495.png"
       },
-      "goals": null
+      "goals": [
+       1,
+       3
+      ]
      },
      {
       "id": 1648074,
       "date": "2026-12-25T15:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "Netanya",
       "league": {
        "id": 384,
@@ -1742,7 +2128,10 @@
        "ar": "Hapoel Kfar Saba",
        "logo": "https://media.api-sports.io/football/teams/4497.png"
       },
-      "goals": null
+      "goals": [
+       3,
+       1
+      ]
      }
     ]
    },
@@ -1756,9 +2145,9 @@
      {
       "id": 1649646,
       "date": "2026-12-25T17:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
-      "venue": "",
+      "status": "FT",
+      "elapsed": 90,
+      "venue": "Ramtha",
       "league": {
        "id": 387,
        "name": "League",
@@ -1778,7 +2167,10 @@
        "ar": "Al Wihdat",
        "logo": "https://media.api-sports.io/football/teams/4537.png"
       },
-      "goals": null
+      "goals": [
+       2,
+       2
+      ]
      }
     ]
    },
@@ -1790,37 +2182,10 @@
     },
     "matches": [
      {
-      "id": 1640149,
-      "date": "2026-12-25T11:30:00+03:00",
-      "status": "NS",
-      "elapsed": null,
-      "venue": "Gazipur",
-      "league": {
-       "id": 398,
-       "name": "Premier League",
-       "country": "Bangladesh",
-       "logo": "https://media.api-sports.io/football/leagues/398.png",
-       "round": "Regular Season - 10"
-      },
-      "home": {
-       "id": 25415,
-       "name": "Dhaka Wanderers",
-       "ar": "Dhaka Wanderers",
-       "logo": "https://media.api-sports.io/football/teams/25415.png"
-      },
-      "away": {
-       "id": 10106,
-       "name": "Bangladesh Police",
-       "ar": "Bangladesh Police",
-       "logo": "https://media.api-sports.io/football/teams/10106.png"
-      },
-      "goals": null
-     },
-     {
       "id": 1640150,
       "date": "2026-12-25T11:30:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "",
       "league": {
        "id": 398,
@@ -1841,13 +2206,16 @@
        "ar": "Bashundhara Kings",
        "logo": "https://media.api-sports.io/football/teams/5012.png"
       },
-      "goals": null
+      "goals": [
+       0,
+       1
+      ]
      },
      {
       "id": 1640153,
       "date": "2026-12-25T11:30:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "Mymensingh",
       "league": {
        "id": 398,
@@ -1868,7 +2236,10 @@
        "ar": "Chattogram",
        "logo": "https://media.api-sports.io/football/teams/28428.png"
       },
-      "goals": null
+      "goals": [
+       2,
+       0
+      ]
      }
     ]
    },
@@ -1882,8 +2253,8 @@
      {
       "id": 1651273,
       "date": "2026-12-25T18:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "",
       "league": {
        "id": 417,
@@ -1904,13 +2275,16 @@
        "ar": "A'Ali",
        "logo": "https://media.api-sports.io/football/teams/20386.png"
       },
-      "goals": null
+      "goals": [
+       0,
+       1
+      ]
      },
      {
       "id": 1651274,
       "date": "2026-12-25T18:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "",
       "league": {
        "id": 417,
@@ -1931,7 +2305,10 @@
        "ar": "النجمة",
        "logo": "https://media.api-sports.io/football/teams/5479.png"
       },
-      "goals": null
+      "goals": [
+       6,
+       2
+      ]
      }
     ]
    },
@@ -1945,9 +2322,9 @@
      {
       "id": 1630489,
       "date": "2026-12-25T13:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
-      "venue": "",
+      "status": "FT",
+      "elapsed": 90,
+      "venue": "Zaqatala",
       "league": {
        "id": 418,
        "name": "Birinci Dasta",
@@ -1967,7 +2344,10 @@
        "ar": "Şahdağ",
        "logo": "https://media.api-sports.io/football/teams/5576.png"
       },
-      "goals": null
+      "goals": [
+       0,
+       3
+      ]
      }
     ]
    },
@@ -1981,8 +2361,8 @@
      {
       "id": 1645734,
       "date": "2026-12-25T15:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "Aleppo",
       "league": {
        "id": 425,
@@ -2003,13 +2383,16 @@
        "ar": "Damascus Al-Ahli",
        "logo": "https://media.api-sports.io/football/teams/27269.png"
       },
-      "goals": null
+      "goals": [
+       1,
+       0
+      ]
      },
      {
       "id": 1645735,
       "date": "2026-12-25T15:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "Homs",
       "league": {
        "id": 425,
@@ -2030,13 +2413,16 @@
        "ar": "Shorta",
        "logo": "https://media.api-sports.io/football/teams/9123.png"
       },
-      "goals": null
+      "goals": [
+       2,
+       1
+      ]
      },
      {
       "id": 1645736,
       "date": "2026-12-25T15:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "",
       "league": {
        "id": 425,
@@ -2057,14 +2443,17 @@
        "ar": "Foutoua",
        "logo": "https://media.api-sports.io/football/teams/9114.png"
       },
-      "goals": null
+      "goals": [
+       3,
+       1
+      ]
      },
      {
       "id": 1645737,
       "date": "2026-12-25T15:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
-      "venue": "",
+      "status": "FT",
+      "elapsed": 90,
+      "venue": "Al Fayhaa Stadium",
       "league": {
        "id": 425,
        "name": "Premier League",
@@ -2084,13 +2473,16 @@
        "ar": "Horriya",
        "logo": "https://media.api-sports.io/football/teams/15301.png"
       },
-      "goals": null
+      "goals": [
+       0,
+       2
+      ]
      },
      {
       "id": 1645738,
       "date": "2026-12-25T15:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "",
       "league": {
        "id": 425,
@@ -2111,7 +2503,10 @@
        "ar": "Al Taliya",
        "logo": "https://media.api-sports.io/football/teams/9113.png"
       },
-      "goals": null
+      "goals": [
+       0,
+       0
+      ]
      }
     ]
    },
@@ -2125,8 +2520,8 @@
      {
       "id": 1621440,
       "date": "2026-12-25T12:30:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "",
       "league": {
        "id": 496,
@@ -2147,14 +2542,17 @@
        "ar": "Beitar Nahariya",
        "logo": "https://media.api-sports.io/football/teams/6134.png"
       },
-      "goals": null
+      "goals": [
+       1,
+       1
+      ]
      },
      {
       "id": 1621723,
       "date": "2026-12-25T13:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
-      "venue": "",
+      "status": "FT",
+      "elapsed": 90,
+      "venue": "Rehovot",
       "league": {
        "id": 496,
        "name": "Liga Alef",
@@ -2174,13 +2572,16 @@
        "ar": "FC Jerusalem",
        "logo": "https://media.api-sports.io/football/teams/17996.png"
       },
-      "goals": null
+      "goals": [
+       3,
+       0
+      ]
      },
      {
       "id": 1621726,
       "date": "2026-12-25T13:00:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "",
       "league": {
        "id": 496,
@@ -2201,13 +2602,16 @@
        "ar": "Hapoel Sderot",
        "logo": "https://media.api-sports.io/football/teams/6167.png"
       },
-      "goals": null
+      "goals": [
+       1,
+       4
+      ]
      },
      {
       "id": 1621436,
       "date": "2026-12-25T13:30:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "",
       "league": {
        "id": 496,
@@ -2228,13 +2632,16 @@
        "ar": "Tira",
        "logo": "https://media.api-sports.io/football/teams/6210.png"
       },
-      "goals": null
+      "goals": [
+       1,
+       1
+      ]
      },
      {
       "id": 1621728,
       "date": "2026-12-25T13:30:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "",
       "league": {
        "id": 496,
@@ -2255,13 +2662,16 @@
        "ar": "Hapoel Herzliya",
        "logo": "https://media.api-sports.io/football/teams/6153.png"
       },
-      "goals": null
+      "goals": [
+       0,
+       2
+      ]
      },
      {
       "id": 1628911,
       "date": "2026-12-25T13:40:00+03:00",
-      "status": "NS",
-      "elapsed": null,
+      "status": "FT",
+      "elapsed": 90,
       "venue": "",
       "league": {
        "id": 496,
@@ -2282,218 +2692,69 @@
        "ar": "Ironi Beit Shemesh",
        "logo": "https://media.api-sports.io/football/teams/22856.png"
       },
-      "goals": null
-     }
-    ]
-   }
-  ]
- },
- "yesterday": {
-  "date": "2026-12-24",
-  "groups": [
-   {
-    "league": {
-     "id": 301,
-     "name": "Pro League",
-     "logo": "https://media.api-sports.io/football/leagues/301.png"
-    },
-    "matches": [
-     {
-      "id": 1643085,
-      "date": "2026-12-24T15:50:00+03:00",
-      "status": "FT",
-      "elapsed": 90,
-      "venue": "Dubai",
-      "league": {
-       "id": 301,
-       "name": "Pro League",
-       "country": "United-Arab-Emirates",
-       "logo": "https://media.api-sports.io/football/leagues/301.png",
-       "round": "Regular Season - 12"
-      },
-      "home": {
-       "id": 10155,
-       "name": "Al Nasr",
-       "ar": "النصر الإماراتي",
-       "logo": "https://media.api-sports.io/football/teams/10155.png"
-      },
-      "away": {
-       "id": 4912,
-       "name": "Khorfakkan",
-       "ar": "Khorfakkan",
-       "logo": "https://media.api-sports.io/football/teams/4912.png"
-      },
       "goals": [
-       3,
+       1,
        1
       ]
      },
      {
-      "id": 1643089,
-      "date": "2026-12-24T18:35:00+03:00",
+      "id": 1621439,
+      "date": "2026-12-25T14:00:00+03:00",
       "status": "FT",
       "elapsed": 90,
-      "venue": "Sharjah",
+      "venue": "",
       "league": {
-       "id": 301,
-       "name": "Pro League",
-       "country": "United-Arab-Emirates",
-       "logo": "https://media.api-sports.io/football/leagues/301.png",
-       "round": "Regular Season - 12"
+       "id": 496,
+       "name": "Liga Alef",
+       "country": "Israel",
+       "logo": "https://media.api-sports.io/football/leagues/496.png",
+       "round": "North - 16"
       },
       "home": {
-       "id": 2874,
-       "name": "Sharjah FC",
-       "ar": "الشارقة",
-       "logo": "https://media.api-sports.io/football/teams/2874.png"
+       "id": 6198,
+       "name": "Maccabi Nujeidat Ahmed",
+       "ar": "Maccabi Nujeidat Ahmed",
+       "logo": "https://media.api-sports.io/football/teams/6198.png"
       },
       "away": {
-       "id": 2865,
-       "name": "Al Ain",
-       "ar": "العين",
-       "logo": "https://media.api-sports.io/football/teams/2865.png"
+       "id": 20101,
+       "name": "Hapoel Ironi Karmiel",
+       "ar": "Hapoel Ironi Karmiel",
+       "logo": "https://media.api-sports.io/football/teams/20101.png"
       },
       "goals": [
        1,
        2
       ]
-     }
-    ]
-   },
-   {
-    "league": {
-     "id": 233,
-     "name": "Premier League",
-     "logo": "https://media.api-sports.io/football/leagues/233.png"
-    },
-    "matches": [
+     },
      {
-      "id": 1612316,
-      "date": "2026-12-24T18:00:00+03:00",
+      "id": 1621906,
+      "date": "2026-12-25T14:00:00+03:00",
       "status": "FT",
       "elapsed": 90,
-      "venue": "Alexandria",
+      "venue": "",
       "league": {
-       "id": 233,
-       "name": "Premier League",
-       "country": "Egypt",
-       "logo": "https://media.api-sports.io/football/leagues/233.png",
-       "round": "Regular Season - 12"
+       "id": 496,
+       "name": "Liga Alef",
+       "country": "Israel",
+       "logo": "https://media.api-sports.io/football/leagues/496.png",
+       "round": "North - 16"
       },
       "home": {
-       "id": 1572,
-       "name": "Al Ittihad",
-       "ar": "الاتحاد",
-       "logo": "https://media.api-sports.io/football/teams/1572.png"
+       "id": 6155,
+       "name": "Hapoel Ihud Bnei Jatt",
+       "ar": "Hapoel Ihud Bnei Jatt",
+       "logo": "https://media.api-sports.io/football/teams/6155.png"
       },
       "away": {
-       "id": 7520,
-       "name": "Masr",
-       "ar": "Masr",
-       "logo": "https://media.api-sports.io/football/teams/7520.png"
+       "id": 6175,
+       "name": "Ironi Baka El Garbiya",
+       "ar": "Ironi Baka El Garbiya",
+       "logo": "https://media.api-sports.io/football/teams/6175.png"
       },
       "goals": [
        2,
-       0
-      ]
-     },
-     {
-      "id": 1612317,
-      "date": "2026-12-24T21:00:00+03:00",
-      "status": "FT",
-      "elapsed": 90,
-      "venue": "Cairo",
-      "league": {
-       "id": 233,
-       "name": "Premier League",
-       "country": "Egypt",
-       "logo": "https://media.api-sports.io/football/leagues/233.png",
-       "round": "Regular Season - 12"
-      },
-      "home": {
-       "id": 14651,
-       "name": "Ceramica Cleopatra",
-       "ar": "Ceramica Cleopatra",
-       "logo": "https://media.api-sports.io/football/teams/14651.png"
-      },
-      "away": {
-       "id": 1577,
-       "name": "Al Ahly",
-       "ar": "الأهلي المصري",
-       "logo": "https://media.api-sports.io/football/teams/1577.png"
-      },
-      "goals": [
-       2,
-       2
-      ]
-     },
-     {
-      "id": 1612318,
-      "date": "2026-12-24T21:00:00+03:00",
-      "status": "FT",
-      "elapsed": 90,
-      "venue": "Suez",
-      "league": {
-       "id": 233,
-       "name": "Premier League",
-       "country": "Egypt",
-       "logo": "https://media.api-sports.io/football/leagues/233.png",
-       "round": "Regular Season - 12"
-      },
-      "home": {
-       "id": 1041,
-       "name": "Petrojet",
-       "ar": "Petrojet",
-       "logo": "https://media.api-sports.io/football/teams/1041.png"
-      },
-      "away": {
-       "id": 16431,
-       "name": "Future FC",
-       "ar": "Future FC",
-       "logo": "https://media.api-sports.io/football/teams/16431.png"
-      },
-      "goals": [
-       0,
        1
-      ]
-     }
-    ]
-   },
-   {
-    "league": {
-     "id": 200,
-     "name": "Botola Pro",
-     "logo": "https://media.api-sports.io/football/leagues/200.png"
-    },
-    "matches": [
-     {
-      "id": 1657501,
-      "date": "2026-12-24T21:00:00+03:00",
-      "status": "FT",
-      "elapsed": 90,
-      "venue": "Casablanca",
-      "league": {
-       "id": 200,
-       "name": "Botola Pro",
-       "country": "Morocco",
-       "logo": "https://media.api-sports.io/football/leagues/200.png",
-       "round": "Regular Season - 11"
-      },
-      "home": {
-       "id": 976,
-       "name": "Raja Casablanca",
-       "ar": "الرجاء",
-       "logo": "https://media.api-sports.io/football/teams/976.png"
-      },
-      "away": {
-       "id": 968,
-       "name": "Wydad AC",
-       "ar": "Wydad AC",
-       "logo": "https://media.api-sports.io/football/teams/968.png"
-      },
-      "goals": [
-       3,
-       2
       ]
      }
     ]
@@ -3748,54 +4009,27 @@
  },
  "errors": [
   {
-   "endpoint": "status",
-   "params": {},
-   "error": [
-    "You have reached the request limit for the day, Go to https://dashboard.api-football.com to upgrade your plan."
-   ]
-  },
-  {
-   "endpoint": "fixtures",
-   "params": {
-    "date": "2026-12-25",
-    "timezone": "Asia/Riyadh"
-   },
-   "error": [
-    "You have reached the request limit for the day, Go to https://dashboard.api-football.com to upgrade your plan."
-   ]
-  },
-  {
-   "endpoint": "fixtures",
-   "params": {
-    "date": "2026-12-24",
-    "timezone": "Asia/Riyadh"
-   },
-   "error": [
-    "You have reached the request limit for the day, Go to https://dashboard.api-football.com to upgrade your plan."
-   ]
-  },
-  {
    "endpoint": "fixtures",
    "params": {
     "date": "2026-12-14",
     "timezone": "Asia/Riyadh"
    },
    "error": [
-    "Free plans do not have access to this date, try from 2026-12-24 to 2026-12-26."
+    "Free plans do not have access to this date, try from 2026-12-25 to 2026-12-27."
    ]
   },
   {
    "endpoint": "fixtures",
    "params": {
-    "date": "2026-12-26",
+    "date": "2026-12-28",
     "timezone": "Asia/Riyadh"
    },
    "error": [
-    "You have reached the request limit for the day, Go to https://dashboard.api-football.com to upgrade your plan."
+    "Free plans do not have access to this date, try from 2026-12-25 to 2026-12-27."
    ]
   }
  ],
- "requests": 5,
+ "requests": 6,
  "plan": "Pro",
  "archiveComplete": false
 }
