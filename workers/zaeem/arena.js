@@ -1,5 +1,5 @@
 /* التحدي المباشر: لاعبين اثنين، نفس الـ5 أسئلة بنفس اللحظة. السيرفر هو اللي يصحح ويحسب الوقت.
-   نوعين: qz خمس أسئلة والأسرع أكثر نقاط (التحدي السريع)، pk ركلات ترجيح: سؤال تسدد وسؤال تصد (رابط الصديق)
+   نوعين: qz خمس أسئلة والأسرع أكثر نقاط (للصفحات القديمة)، pk ركلات ترجيح: سؤال تسدد وسؤال تصد (السريع ورابط الصديق)
    حالات المتصل (st): idle داخل الموقع، wait ينتظر أي خصم، room ينتظر صديقه برابط، play يلعب */
 import { DurableObject } from "cloudflare:workers";
 import { playerId } from "./worker.js";
@@ -50,9 +50,11 @@ export class Arena extends DurableObject {
     if (b.t === "z") return this.aimed(ws, a, b);
     if (b.t === "leave") return this.leave(ws, a);
     if (a.st === "play" && this.m.has(a.mid)) return;
+    const md = b.md === "pk" ? "pk" : "qz";
+    if (b.t === "find" || b.t === "accept") this.set(ws, { md });
     if (b.t === "find") return this.find(ws);
     if (b.t === "accept") return this.accept(ws, b.w);
-    if (b.t === "room" && /^[0-9a-z]{6,16}$/.test(b.c || "")) return this.room(ws, b.c, b.md === "pk" ? "pk" : "qz");
+    if (b.t === "room" && /^[0-9a-z]{6,16}$/.test(b.c || "")) return this.room(ws, b.c, md);
 
   }
   async hello(ws, b) {
@@ -66,11 +68,13 @@ export class Arena extends DurableObject {
     const w = this.peers().find((x) => x !== ws && this.at(x).st === "wait"); if (w) this.send(ws, { t: "call", w: this.at(w).w, n: this.at(w).nick || null });
   }
   async name(ws) { const a = this.at(ws); try { this.set(ws, { nick: await this.env.BOARD.get(this.env.BOARD.idFromName("board")).nickOf(a.id) }); } catch {} }
+  /* صفحة قديمة مفتوحة عند أحدهم ما تعرف الترجيح، فيلعبون 5 أسئلة */
+  mode(x, y) { return this.at(x).md === "pk" && this.at(y).md === "pk" ? "pk" : "qz"; }
   async find(ws) {
     await this.name(ws);
     const me = this.at(ws); if (!me.id || me.st === "play") return;
     const o = this.peers().find((w) => w !== ws && this.at(w).st === "wait" && this.at(w).id !== me.id);
-    if (o) return this.start(ws, o);
+    if (o) return this.start(ws, o, this.mode(ws, o));
     if (me.st === "wait") return this.send(ws, { t: "wait" });
     const w = hex(4); this.set(ws, { st: "wait", w, code: null }); this.send(ws, { t: "wait" });
     shuffle(this.peers().filter((x) => x !== ws && this.at(x).st === "idle")).slice(0, 60).forEach((x) => this.send(x, { t: "call", w, n: this.at(ws).nick || null }));
@@ -78,7 +82,7 @@ export class Arena extends DurableObject {
   async accept(ws, w) {
     await this.name(ws); const me = this.at(ws); if (!me.id || me.st === "play") return;
     const o = this.peers().find((x) => x !== ws && this.at(x).st === "wait" && this.at(x).w === w && this.at(x).id !== me.id);
-    if (o) return this.start(ws, o);
+    if (o) return this.start(ws, o, this.mode(ws, o));
     this.send(ws, { t: "late" }); return this.find(ws);
   }
   async room(ws, code, md) {
