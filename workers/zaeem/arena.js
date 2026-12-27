@@ -4,6 +4,8 @@
 import { DurableObject } from "cloudflare:workers";
 import { playerId } from "./worker.js";
 import { LEVELS } from "./levels.js";
+/* رقم نسخة الصفحة. ارفعه هنا وفي online.js (VER) بعد ما تنزل صفحة جديدة، والصفحات القديمة تحدّث نفسها */
+const PAGE = 2;
 const PLAN = [1, 1, 2, 2, 3], Q_MS = 15000, GRACE = 800, INTRO = 3600, REVEAL = 3300, AWAY = 10000, AIM_MS = 8000, PK_REVEAL = 2100, PK_KICK = 3900, ROUNDS = 5, MAX_ROUNDS = 10, GHOST = 75000, MAX = 2000;
 const shuffle = (a) => { a = [...a]; for (let i = a.length; i-- > 1;) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const hex = (n) => [...crypto.getRandomValues(new Uint8Array(n))].map((x) => x.toString(16).padStart(2, "0")).join("");
@@ -28,7 +30,7 @@ export class Arena extends DurableObject {
   count(all) { return new Set(all.map((w) => this.at(w).id)).size; }
   online(ws) {
     const all = this.peers(), n = this.count(all);
-    this.send(ws, { t: "n", n });
+    this.send(ws, { t: "n", n, v: PAGE });
     this.tell();
   }
   /* يبلغ الباقين بعدد الموجودين، مرة كل 4 ثواني بالكثير */
@@ -51,7 +53,6 @@ export class Arena extends DurableObject {
     if (b.t === "leave") return this.leave(ws, a);
     if (a.st === "play" && this.m.has(a.mid)) return;
     const md = b.md === "pk" ? "pk" : "qz";
-    if (b.t === "find" || b.t === "accept") this.set(ws, { md });
     if (b.t === "find") return this.find(ws);
     if (b.t === "accept") return this.accept(ws, b.w);
     if (b.t === "room" && /^[0-9a-z]{6,16}$/.test(b.c || "")) return this.room(ws, b.c, md);
@@ -68,13 +69,12 @@ export class Arena extends DurableObject {
     const w = this.peers().find((x) => x !== ws && this.at(x).st === "wait"); if (w) this.send(ws, { t: "call", w: this.at(w).w, n: this.at(w).nick || null });
   }
   async name(ws) { const a = this.at(ws); try { this.set(ws, { nick: await this.env.BOARD.get(this.env.BOARD.idFromName("board")).nickOf(a.id) }); } catch {} }
-  /* صفحة قديمة مفتوحة عند أحدهم ما تعرف الترجيح، فيلعبون 5 أسئلة */
-  mode(x, y) { return this.at(x).md === "pk" && this.at(y).md === "pk" ? "pk" : "qz"; }
+  /* التحدي السريع ترجيح دايم، حتى لو أحدهم فاتح نسخة محفوظة من قبل: النوع يحدده السيرفر مو الصفحة */
   async find(ws) {
     await this.name(ws);
     const me = this.at(ws); if (!me.id || me.st === "play") return;
     const o = this.peers().find((w) => w !== ws && this.at(w).st === "wait" && this.at(w).id !== me.id);
-    if (o) return this.start(ws, o, this.mode(ws, o));
+    if (o) return this.start(ws, o, "pk");
     if (me.st === "wait") return this.send(ws, { t: "wait" });
     const w = hex(4); this.set(ws, { st: "wait", w, code: null }); this.send(ws, { t: "wait" });
     shuffle(this.peers().filter((x) => x !== ws && this.at(x).st === "idle")).slice(0, 60).forEach((x) => this.send(x, { t: "call", w, n: this.at(ws).nick || null }));
@@ -82,7 +82,7 @@ export class Arena extends DurableObject {
   async accept(ws, w) {
     await this.name(ws); const me = this.at(ws); if (!me.id || me.st === "play") return;
     const o = this.peers().find((x) => x !== ws && this.at(x).st === "wait" && this.at(x).w === w && this.at(x).id !== me.id);
-    if (o) return this.start(ws, o, this.mode(ws, o));
+    if (o) return this.start(ws, o, "pk");
     this.send(ws, { t: "late" }); return this.find(ws);
   }
   async room(ws, code, md) {
