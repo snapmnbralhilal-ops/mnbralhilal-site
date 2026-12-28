@@ -5,7 +5,7 @@ import { DurableObject } from "cloudflare:workers";
 import { playerId } from "./worker.js";
 import { LEVELS } from "./levels.js";
 /* رقم نسخة الصفحة. ارفعه هنا وفي online.js (VER) بعد ما تنزل صفحة جديدة، والصفحات القديمة تحدّث نفسها */
-const PAGE = 2;
+const PAGE = 3;
 const PLAN = [1, 1, 2, 2, 3], Q_MS = 15000, GRACE = 800, INTRO = 3600, REVEAL = 3300, AWAY = 10000, AIM_MS = 8000, PK_REVEAL = 2100, PK_KICK = 3900, ROUNDS = 5, MAX_ROUNDS = 10, GHOST = 75000, MAX = 2000;
 const shuffle = (a) => { a = [...a]; for (let i = a.length; i-- > 1;) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const hex = (n) => [...crypto.getRandomValues(new Uint8Array(n))].map((x) => x.toString(16).padStart(2, "0")).join("");
