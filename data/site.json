@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:55:19.774Z",
+ "updated": "2026-12-28T10:49:56.984Z",
  "hilal": {
   "teamId": 2932,
   "upcoming": [
@@ -503,7 +503,7 @@
   },
   {
    "tag": "عالمي",
-   "title": "10 مباريات اليوم في أبرز الدوريات",
+   "title": "11 مباراة اليوم في أبرز الدوريات",
    "body": "أبرزها في دوري يلو.",
    "link": "#today"
   }
@@ -525,7 +525,7 @@
       "date": "2026-12-28T15:30:00+03:00",
       "status": "NS",
       "elapsed": null,
-      "venue": "Sakakah",
+      "venue": "Sakaka",
       "league": {
        "id": 308,
        "name": "Division 1",
@@ -552,7 +552,7 @@
       "date": "2026-12-28T15:30:00+03:00",
       "status": "NS",
       "elapsed": null,
-      "venue": "Prince Abdul Aziz bin Masaad Stadium",
+      "venue": "Ha'il",
       "league": {
        "id": 308,
        "name": "Division 1",
@@ -598,6 +598,42 @@
        "name": "Al-Raed",
        "ar": "الرائد",
        "logo": "https://media.api-sports.io/football/teams/2935.png"
+      },
+      "goals": null
+     }
+    ]
+   },
+   {
+    "league": {
+     "id": 10,
+     "name": "Friendlies",
+     "logo": "https://media.api-sports.io/football/leagues/10.png"
+    },
+    "matches": [
+     {
+      "id": 1667368,
+      "date": "2026-12-28T15:00:00+03:00",
+      "status": "NS",
+      "elapsed": null,
+      "venue": "",
+      "league": {
+       "id": 10,
+       "name": "Friendlies",
+       "country": "World",
+       "logo": "https://media.api-sports.io/football/leagues/10.png",
+       "round": "Group Stage"
+      },
+      "home": {
+       "id": 19626,
+       "name": "Iraq U20",
+       "ar": "Iraq U20",
+       "logo": "https://media.api-sports.io/football/teams/19626.png"
+      },
+      "away": {
+       "id": 10312,
+       "name": "Iran U20",
+       "ar": "Iran U20",
+       "logo": "https://media.api-sports.io/football/teams/10312.png"
       },
       "goals": null
      }
@@ -949,6 +985,75 @@
       "goals": [
        1,
        1
+      ]
+     }
+    ]
+   },
+   {
+    "league": {
+     "id": 10,
+     "name": "Friendlies",
+     "logo": "https://media.api-sports.io/football/leagues/10.png"
+    },
+    "matches": [
+     {
+      "id": 1667323,
+      "date": "2026-12-27T05:00:00+03:00",
+      "status": "FT",
+      "elapsed": 90,
+      "venue": "Mito",
+      "league": {
+       "id": 10,
+       "name": "Friendlies",
+       "country": "World",
+       "logo": "https://media.api-sports.io/football/leagues/10.png",
+       "round": "Friendly International"
+      },
+      "home": {
+       "id": 18982,
+       "name": "Japan U19",
+       "ar": "Japan U19",
+       "logo": "https://media.api-sports.io/football/teams/18982.png"
+      },
+      "away": {
+       "id": 21061,
+       "name": "Uzbekistan U20",
+       "ar": "Uzbekistan U20",
+       "logo": "https://media.api-sports.io/football/teams/21061.png"
+      },
+      "goals": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": 1667324,
+      "date": "2026-12-27T16:00:00+03:00",
+      "status": "FT",
+      "elapsed": 90,
+      "venue": "",
+      "league": {
+       "id": 10,
+       "name": "Friendlies",
+       "country": "World",
+       "logo": "https://media.api-sports.io/football/leagues/10.png",
+       "round": "Friendly International"
+      },
+      "home": {
+       "id": 19627,
+       "name": "Jordan U20",
+       "ar": "Jordan U20",
+       "logo": "https://media.api-sports.io/football/teams/19627.png"
+      },
+      "away": {
+       "id": 19628,
+       "name": "Lebanon U20",
+       "ar": "Lebanon U20",
+       "logo": "https://media.api-sports.io/football/teams/19628.png"
+      },
+      "goals": [
+       0,
+       0
       ]
      }
     ]
