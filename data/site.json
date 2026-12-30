@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:25:34.335Z",
+ "updated": "2026-12-30T21:33:19.434Z",
  "hilal": {
   "teamId": 2932,
   "upcoming": [
@@ -2563,7 +2563,7 @@
   {
    "endpoint": "fixtures",
    "params": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "timezone": "Asia/Riyadh"
    },
    "error": [
@@ -2573,7 +2573,7 @@
   {
    "endpoint": "fixtures",
    "params": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "timezone": "Asia/Riyadh"
    },
    "error": [
@@ -2593,11 +2593,11 @@
   {
    "endpoint": "fixtures",
    "params": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "timezone": "Asia/Riyadh"
    },
    "error": [
-    "Your account is suspended, check on https://dashboard.api-football.com."
+    "Free plans do not have access to this date, try from 2026-12-29 to 2026-12-31."
    ]
   }
  ],
