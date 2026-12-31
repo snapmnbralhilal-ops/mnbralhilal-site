@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:33:19.434Z",
+ "updated": "2026-12-31T01:55:19.064Z",
  "hilal": {
   "teamId": 2932,
   "upcoming": [
@@ -2587,7 +2587,7 @@
     "timezone": "Asia/Riyadh"
    },
    "error": [
-    "Free plans do not have access to this date, try from 2026-12-29 to 2026-12-31."
+    "Free plans do not have access to this date, try from 2026-12-30 to 2027-01-01."
    ]
   },
   {
@@ -2597,7 +2597,7 @@
     "timezone": "Asia/Riyadh"
    },
    "error": [
-    "Free plans do not have access to this date, try from 2026-12-29 to 2026-12-31."
+    "Your account is suspended, check on https://dashboard.api-football.com."
    ]
   }
  ],
