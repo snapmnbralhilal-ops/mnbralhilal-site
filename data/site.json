@@ -1,35 +1,8 @@
 {
- "updated": "2027-01-01T18:55:51.295Z",
+ "updated": "2027-01-02T00:28:22.215Z",
  "hilal": {
   "teamId": 2932,
   "upcoming": [
-   {
-    "id": -2026111308,
-    "date": "2027-01-01T20:30:00+03:00",
-    "status": "NS",
-    "elapsed": null,
-    "venue": "الأول بارك - الرياض",
-    "league": {
-     "id": 307,
-     "name": "Pro League",
-     "country": "Saudi-Arabia",
-     "logo": "https://media.api-sports.io/football/leagues/307.png",
-     "round": "Regular Season - 17"
-    },
-    "home": {
-     "id": 2939,
-     "name": "Al-Nassr",
-     "logo": "https://media.api-sports.io/football/teams/2939.png"
-    },
-    "away": {
-     "id": 2932,
-     "name": "Al-Hilal Saudi FC",
-     "ar": "الهلال",
-     "logo": "https://media.api-sports.io/football/teams/2932.png"
-    },
-    "goals": null,
-    "verified": true
-   },
    {
     "id": -2026111309,
     "date": "2027-01-08T16:35:00+03:00",
@@ -491,8 +464,8 @@
   },
   {
    "tag": "الهلال",
-   "title": "الهلال يحل ضيفاً على النصر في دوري روشن السعودي",
-   "body": "الجمعة، 1 يناير الساعة 20:30 بتوقيت مكة.",
+   "title": "الهلال يحل ضيفاً على الفيصلي في دوري روشن السعودي",
+   "body": "الجمعة، 8 يناير الساعة 16:35 بتوقيت مكة.",
    "link": "#hilal"
   },
   {
@@ -2563,6 +2536,16 @@
   {
    "endpoint": "fixtures",
    "params": {
+    "date": "2027-01-02",
+    "timezone": "Asia/Riyadh"
+   },
+   "error": [
+    "Your account is suspended, check on https://dashboard.api-football.com."
+   ]
+  },
+  {
+   "endpoint": "fixtures",
+   "params": {
     "date": "2027-01-01",
     "timezone": "Asia/Riyadh"
    },
@@ -2577,23 +2560,13 @@
     "timezone": "Asia/Riyadh"
    },
    "error": [
-    "Your account is suspended, check on https://dashboard.api-football.com."
+    "Free plans do not have access to this date, try from 2027-01-01 to 2027-01-03."
    ]
   },
   {
    "endpoint": "fixtures",
    "params": {
-    "date": "2026-12-30",
-    "timezone": "Asia/Riyadh"
-   },
-   "error": [
-    "Free plans do not have access to this date, try from 2026-12-31 to 2027-01-02."
-   ]
-  },
-  {
-   "endpoint": "fixtures",
-   "params": {
-    "date": "2027-01-02",
+    "date": "2027-01-03",
     "timezone": "Asia/Riyadh"
    },
    "error": [
